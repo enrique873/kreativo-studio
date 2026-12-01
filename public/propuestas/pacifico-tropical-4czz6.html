@@ -198,13 +198,34 @@ h2,h3,.k{break-after:avoid;break-inside:avoid}
 #siguiente{break-inside:avoid}
 }
 
+
+.fxbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;border-radius:14px;overflow:hidden;border:1px solid var(--cyan)}
+.fxbar>div{background:var(--cyan-soft);padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.fxk{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);font-weight:500}
+.fxbar b{font:700 20px 'Josefin Sans',sans-serif;color:var(--title);letter-spacing:-.01em}
+.fxs{font-size:12.5px;color:var(--mid)}
+.fee .fa{font:700 32px 'Josefin Sans',sans-serif;color:var(--title);letter-spacing:-.02em;margin-top:4px}
+.fee .fa span{font:500 15px 'DM Sans',sans-serif;color:var(--ink);letter-spacing:0}
+.fee .fc{font-size:13px;color:var(--mid);margin:4px 0 10px}
+.fee p{color:var(--mid)}
+.fee.on{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan) inset}
+.vig{background:var(--cyan-soft);border:1px solid var(--cyan);border-radius:10px;padding:12px 14px;font-size:14.5px;margin:-4px 0 14px}
+@media (max-width:700px){.fxbar{grid-template-columns:1fr}}
+@media print{.fxbar,.fee{break-inside:avoid}#inversion{break-before:page}section{padding:16px 0}footer{break-before:avoid;padding:16px 0 0;margin-top:8px}}
+
+.steps3{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;align-items:stretch;gap:8px;margin-top:12px}
+.arw{display:flex;align-items:center;justify-content:center;color:var(--cyan-ink);font-size:22px}
+.when3{display:inline-block;font-size:12px;font-weight:500;color:var(--cyan-ink);background:var(--cyan-soft);border-radius:100px;padding:3px 10px;margin-bottom:10px}
+.tb th,.tb td,.tb td.num,.tb th.num{text-align:left}
+@media (max-width:900px){.steps3{grid-template-columns:1fr}.arw{transform:rotate(90deg);height:24px}}
+@media print{.steps3{grid-template-columns:1fr 28px 1fr 28px 1fr}.arw{transform:none}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><a class="logo" href="https://kreativostudio.com" target="_blank" rel="noopener" aria-label="Kreativo Studio"><span class="ks">KS</span><span class="wm">Kreativo Studio</span></a>
 <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
-<ul class="nav-links" id="navLinks"><li><a href="#plan">Plan</a></li><li><a href="#medios">Medios</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#inversion">Inversión</a></li><li><a href="#terminos">Términos</a></li><li><a class="nav-cta" href="#siguiente">Siguiente paso</a></li></ul></div></nav>
-<header class="hero"><div class="wrap"><div class="eyebrow">Propuesta · Noviembre 2026</div><h1>Pacífico Tropical<br>en Colombia</h1><p class="lead">Un plan por fases para lanzar la tienda, encontrar qué vende y hacerla rentable, con la inversión justa en cada momento.</p><p class="by">Kreativo Studio · con Hado International Service Group</p><p class="valid">Vigente hasta el 30 de diciembre de 2026</p><div class="hero-actions"><a class="btn" href="#plan">Ver el plan</a><a class="btn2" href="#inversion">Inversión →</a><a class="btn2 pdf-btn" href="pacifico-tropical-4czz6.pdf" download="Propuesta Pacífico Tropical - Kreativo Studio.pdf">Descargar PDF ↓</a></div></div></header>
+<ul class="nav-links" id="navLinks"><li><a href="#plan">Plan</a></li><li><a href="#medios">Medios</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#inversion">Honorarios</a></li><li><a href="#terminos">Términos</a></li><li><a class="nav-cta" href="#siguiente">Siguiente paso</a></li></ul></div></nav>
+<header class="hero"><div class="wrap"><div class="eyebrow">Propuesta · Noviembre 2026</div><h1>Pacífico Tropical<br>en Colombia</h1><p class="lead">Un plan por fases para lanzar la tienda, encontrar qué vende y hacerla rentable, con la inversión justa en cada momento.</p><p class="by">Kreativo Studio · con Hado International Service Group</p><p class="valid">Propuesta vigente por 30 días: del 30 de noviembre al 30 de diciembre de 2026</p><div class="hero-actions"><a class="btn" href="#plan">Ver el plan</a><a class="btn2" href="#inversion">Honorarios →</a><a class="btn2 pdf-btn" href="pacifico-tropical-4czz6.pdf" download="Propuesta Pacífico Tropical - Kreativo Studio.pdf">Descargar PDF ↓</a></div></div></header>
 <div class="wrap">
 
 <section><h2><span class="n">1</span>Lo que entendimos</h2>
@@ -287,15 +308,15 @@ h2,h3,.k{break-after:avoid;break-inside:avoid}
 
 <section id="medios"><h2><span class="n">7</span>Inversión en medios por fase</h2>
 <div class="grid g3">
-<div class="card lvl"><div class="k">Fase 1 · Descubrimiento</div><div class="amt">13 M COP</div><div class="cur">al mes · ≈ $76,400 MXN</div><p>Meta 80 % y Google 20 %. Enero arranca con 7.7 M COP, solo con las marcas de tracción.</p></div>
-<div class="card lvl on"><div class="k">Fase 2 · Conversión y crecimiento</div><div class="amt">29 M COP</div><div class="cur">al mes · ≈ $170,600 MXN</div><p>Meta 69 %, Google 17 % y programática 14 %.</p></div>
-<div class="card lvl"><div class="k">Fase 3 · Escala</div><div class="amt">Desde 41 M COP</div><div class="cur">al mes · ≈ $240,600 MXN</div><p>Se suman creadores, afiliados y marketplaces. Se define al llegar.</p></div>
+<div class="card lvl"><div class="k">Fase 1 · Descubrimiento</div><div class="amt">13,000,000 COP</div><div class="cur">al mes · ≈ 73,000 MXN</div><p>Meta 80 % y Google 20 %. Enero arranca con 7,700,000 COP, solo con las marcas de tracción.</p></div>
+<div class="card lvl on"><div class="k">Fase 2 · Conversión y crecimiento</div><div class="amt">29,000,000 COP</div><div class="cur">al mes · ≈ 163,000 MXN</div><p>Meta 69 %, Google 17 % y programática 14 %.</p></div>
+<div class="card lvl"><div class="k">Fase 3 · Escala</div><div class="amt">Desde 41,000,000 COP</div><div class="cur">al mes · ≈ 230,000 MXN</div><p>Se suman creadores, afiliados y marketplaces. Se define al llegar.</p></div>
 </div>
 <div class="card" style="margin-top:12px"><div class="k">Por qué estos montos</div>
 <div class="fix"><span class="ar">→</span><div><b>Son el mínimo para que las plataformas aprendan.</b> Meta necesita unos 50 resultados por semana en cada grupo de anuncios para optimizar. Con menos, gasta pero no aprende.</div></div>
 <div class="fix"><span class="ar">→</span><div><b>La fase 1 es una inversión.</b> Su objetivo es aprender qué vende, no recuperar todo lo invertido. La rentabilidad se construye en la fase 2.</div></div>
 <div class="fix"><span class="ar">→</span><div><b>Su meta de ventas sale de su catálogo.</b> Con los precios y lo que les deja cada producto calculamos juntos cuánto hay que vender para que la tienda pague medios y operación, y ese es el número que perseguimos en la fase 2.</div></div>
-<p class="note">La inversión en medios se paga directo a las plataformas. Si deciden invertir más, escalamos lo que esté funcionando.</p></div>
+<p class="note">La inversión en medios se paga en pesos colombianos (COP) directo a las plataformas; la referencia en MXN usa 1 MXN = 178 COP. Si deciden invertir más, escalamos lo que esté funcionando.</p></div>
 </section>
 
 <section id="equipo"><h2><span class="n">8</span>El equipo: 9 funciones a su servicio</h2>
@@ -307,21 +328,32 @@ h2,h3,.k{break-after:avoid;break-inside:avoid}
 <p class="note">Estas funciones cubren las fases 0 a 2. No incluyen producción de video nueva, fotografía ni bancos de imágenes.</p></div>
 </section>
 
-<section id="inversion"><h2><span class="n">9</span>Cómo nos asociamos</h2>
-<div class="card"><p class="note" style="margin:0 0 10px">Un fijo parejo para que la operación esté cubierta, y una parte variable para crecer con ustedes cuando las ventas despeguen.</p>
-<table class="tb">
-<tr><th>Concepto</th><th>Qué incluye</th><th class="num">MXN</th></tr>
-<tr><td>Arranque</td><td>Pago único en diciembre. Fase 0 completa: revisión de la tienda y lista para su ingeniero, medición, cuentas y catálogo conectado.</td><td class="num">$35,300<br><span class="note">≈ 6 M COP</span></td></tr>
-<tr class="hl"><td>Gestión mensual</td><td>Las 9 funciones del equipo en las fases 1 y 2: estrategia, operación de campañas, adaptación de piezas, asesoría de la tienda y reporte. Igual todos los meses.</td><td class="num">$60,000 al mes<br><span class="note">≈ 10.2 M COP</span></td></tr>
-<tr class="hl"><td>Crecimiento compartido</td><td>El mes en que la tienda venda más de $375,000 MXN (≈ 63.8 M COP), en lugar de la gestión mensual se cobra $30,000 + 8 % de las ventas netas (sin IVA, envío ni devoluciones). Siempre se cobra el mayor de los dos.</td><td class="num">Variable</td></tr>
-<tr><td>Medios</td><td>Se pagan directo a Meta, Google y las plataformas de programática.</td><td class="num">Según fase</td></tr>
+<section id="inversion"><h2><span class="n">9</span>Nuestros honorarios</h2>
+<div class="fxbar"><div><span class="fxk">Moneda de pago</span><b>Pesos mexicanos (MXN)</b></div><div><span class="fxk">Tipo de cambio de referencia</span><b>1 MXN = 178 COP</b><span class="fxs">mercado, 30 nov 2026</span></div><div><span class="fxk">Vigencia de la propuesta</span><b>30 días</b><span class="fxs">hasta el 30 dic 2026</span></div></div>
+<div class="steps3">
+<div class="card fee"><div class="when3">Mes 1</div><div class="k">1 · Arranque</div><div class="fa">35,300 <span>MXN</span></div><div class="fc">≈ 6,283,400 COP · pago único</div><p>Fase 0 completa: revisión de la tienda y lista para su ingeniero, medición, cuentas y catálogo conectado.</p></div>
+<div class="arw">→</div>
+<div class="card fee on"><div class="when3">Desde el mes 2</div><div class="k">2 · Gestión mensual</div><div class="fa">60,000 <span>MXN al mes</span></div><div class="fc">≈ 10,680,000 COP al mes</div><p>Es el mínimo para operar su cuenta con las 9 funciones del equipo durante las fases 1 y 2. Mismo monto todos los meses.</p></div>
+<div class="arw">→</div>
+<div class="card fee"><div class="when3">Solo cuando sus ventas crecen</div><div class="k">3 · Crecimiento compartido</div><div class="fa">30,000 <span>MXN + 8 % de ventas</span></div><div class="fc">Se activa el mes en que la tienda vende más de 375,000 MXN (≈ 66,750,000 COP)</div><p>Ese mes reemplaza a la gestión mensual y siempre es mayor a 60,000 MXN: crecemos cuando ustedes crecen.</p></div>
+</div>
+<div class="card" style="margin-top:12px"><div class="k">Ejemplos de meses con crecimiento compartido</div>
+<table class="tb left">
+<tr><th>Ventas netas del mes</th><th>Cálculo</th><th>Pagan ese mes</th></tr>
+<tr><td>400,000 MXN <span class="note">(≈ 71,200,000 COP)</span></td><td>30,000 MXN + 32,000 MXN</td><td><b>62,000 MXN</b></td></tr>
+<tr><td>500,000 MXN <span class="note">(≈ 89,000,000 COP)</span></td><td>30,000 MXN + 40,000 MXN</td><td><b>70,000 MXN</b></td></tr>
+<tr><td>750,000 MXN <span class="note">(≈ 133,500,000 COP)</span></td><td>30,000 MXN + 60,000 MXN</td><td><b>90,000 MXN</b></td></tr>
 </table>
-<p class="note">Montos sin IVA. Facturamos mensualmente desde México en pesos mexicanos. La retención en la fuente que aplique en Colombia corre por su cuenta; su contador puede revisar si aplica una tarifa menor por el convenio entre México y Colombia. Revisamos el esquema juntos al cerrar la fase 2.</p></div>
+<p class="note">Mientras las ventas del mes no superen 375,000 MXN, se mantiene la gestión mensual de 60,000 MXN. Ventas netas: sin IVA, envío, devoluciones ni cancelaciones.</p></div>
+<div class="card" style="margin-top:12px"><div class="k">Aparte de nuestros honorarios</div>
+<div class="fix"><span class="ar">→</span><div><b>Medios:</b> los pagan ustedes en COP directo a Meta, Google y programática (sección 7).</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Impuestos y envío del pago:</b> montos sin impuestos. Facturamos desde México en MXN; el tipo de cambio, las comisiones bancarias y la retención que aplique en Colombia corren por su cuenta, de modo que recibimos el monto completo. Su contador puede revisar si el convenio entre México y Colombia reduce esa retención.</div></div>
+</div>
 </section>
 
 <section id="terminos"><h2><span class="n">10</span>Condiciones de la propuesta</h2>
-<p class="note" style="margin:-6px 0 14px">Esta propuesta tiene una vigencia de 30 días naturales a partir de su envío, el 30 de noviembre de 2026, y es válida hasta el 30 de diciembre de 2026.</p>
-<div class="terms"><div class="term-group"><h3>Precios y facturación</h3><ol start="1"><li>Precios en pesos mexicanos (MXN), sin impuestos. Las cifras en pesos colombianos (COP) son solo una referencia, calculadas a 170 COP por MXN.</li><li>Kreativo Studio factura desde México, en MXN. Los pagos deben recibirse completos: el tipo de cambio y las comisiones bancarias de envío corren por cuenta de Pacífico Tropical.</li><li>Cualquier retención o impuesto que aplique en Colombia sobre estos pagos corre por cuenta de Pacífico Tropical y no reduce el monto que recibe Kreativo Studio.</li><li>El arranque se paga al aceptar la propuesta, antes de iniciar la fase 0.</li><li>La gestión mensual se factura al inicio de cada mes y se paga dentro de los 10 días naturales siguientes.</li></ol></div><div class="term-group"><h3>Crecimiento compartido</h3><ol start="6"><li>Ventas netas son las ventas del ecommerce de Pacífico Tropical, sin IVA, costos de envío, devoluciones ni cancelaciones.</li><li>Las ventas del mes se toman del reporte de Shopify. Pacífico Tropical da acceso de lectura para conciliarlas, y el monto variable se factura al mes siguiente.</li><li>Cada mes se cobra el mayor entre la gestión mensual y el esquema variable, nunca los dos.</li></ol></div><div class="term-group"><h3>Inversión en medios</h3><ol start="9"><li>Los medios los paga Pacífico Tropical directo a las plataformas con su propio método de pago, y son adicionales a nuestros honorarios.</li><li>El monto de cada fase lo aprueba Pacífico Tropical por escrito. Kreativo Studio no lo excede sin autorización.</li><li>Las cuentas publicitarias, la medición y el catálogo quedan a nombre de Pacífico Tropical. Sus datos son suyos.</li></ol></div><div class="term-group"><h3>Fases, arranque y aprobaciones</h3><ol start="12"><li>La gestión mensual empieza con la fase 1. El paso de una fase a otra se decide entre ambas partes con base en las metas de cada fase.</li><li><b>Ventana de arranque.</b> Si el inicio de la fase 1 se recorre más de 60 días naturales después de aceptar la propuesta por causas ajenas a Kreativo Studio (tienda, inventario o accesos), cualquiera de las partes puede revisar estos términos.</li><li>Pacífico Tropical aprueba por escrito mensajes y creatividades en una ronda semanal, y es responsable de que lo que se dice de sus productos cumpla la regulación sanitaria de Colombia.</li><li>Los cambios en la tienda los implementa su ingeniero. Kreativo Studio asesora y revisa; no desarrolla la tienda.</li><li>La fase 3 no está incluida en esta propuesta. Se diseña y cotiza aparte.</li></ol></div><div class="term-group"><h3>Relación</h3><ol start="17"><li>Contratación mínima de 6 meses a partir del inicio de la fase 1. Después, cualquiera de las partes puede terminar el servicio con 30 días de aviso por escrito.</li><li>Las creatividades y textos desarrollados para el proyecto son de Pacífico Tropical una vez pagados. La metodología y las herramientas de Kreativo Studio siguen siendo de Kreativo Studio.</li><li>Aplica el acuerdo de confidencialidad firmado entre las partes. Solo se manejan métricas agregadas, sin datos personales de sus clientes.</li><li>El esquema de cobro se revisa de común acuerdo al cerrar la fase 2.</li></ol></div></div></section>
+<p class="vig">Esta propuesta tiene una vigencia de 30 días naturales a partir de su envío, el 30 de noviembre de 2026, y es válida hasta el 30 de diciembre de 2026.</p>
+<div class="terms"><div class="term-group"><h3>Precios y facturación</h3><ol start="1"><li>Nuestros honorarios están en pesos mexicanos (MXN), sin impuestos. Las cifras en pesos colombianos (COP) son solo una referencia, calculadas con el tipo de cambio de mercado del día de envío: 1 MXN = 178 COP (30 de noviembre de 2026).</li><li>Kreativo Studio factura desde México, en MXN. Los pagos deben recibirse completos: el tipo de cambio y las comisiones bancarias de envío corren por cuenta de Pacífico Tropical.</li><li>Cualquier retención o impuesto que aplique en Colombia sobre estos pagos corre por cuenta de Pacífico Tropical y no reduce el monto que recibe Kreativo Studio.</li><li>El arranque se paga al aceptar la propuesta, antes de iniciar la fase 0.</li><li>La gestión mensual se factura al inicio de cada mes y se paga dentro de los 10 días naturales siguientes.</li></ol></div><div class="term-group"><h3>Crecimiento compartido</h3><ol start="6"><li>Ventas netas son las ventas del ecommerce de Pacífico Tropical, sin IVA, costos de envío, devoluciones ni cancelaciones.</li><li>Las ventas del mes se toman del reporte de Shopify. Pacífico Tropical da acceso de lectura para conciliarlas, y el monto variable se factura al mes siguiente.</li><li>El crecimiento compartido se activa solo en los meses en que las ventas netas superan 375,000 MXN y en ese mes reemplaza a la gestión mensual. En los demás meses aplica la gestión mensual de 60,000 MXN. Nunca se cobran los dos.</li></ol></div><div class="term-group"><h3>Inversión en medios</h3><ol start="9"><li>Los medios los paga Pacífico Tropical directo a las plataformas con su propio método de pago, y son adicionales a nuestros honorarios.</li><li>El monto de cada fase lo aprueba Pacífico Tropical por escrito. Kreativo Studio no lo excede sin autorización.</li><li>Las cuentas publicitarias, la medición y el catálogo quedan a nombre de Pacífico Tropical. Sus datos son suyos.</li></ol></div><div class="term-group"><h3>Fases, arranque y aprobaciones</h3><ol start="12"><li>El arranque se cobra en el mes 1 (fase 0) y la gestión mensual a partir del mes 2, con el inicio de la fase 1. El paso de una fase a otra se decide entre ambas partes con base en las metas de cada fase.</li><li><b>Ventana de arranque.</b> Si el inicio de la fase 1 se recorre más de 60 días naturales después de aceptar la propuesta por causas ajenas a Kreativo Studio (tienda, inventario o accesos), cualquiera de las partes puede revisar estos términos.</li><li>Pacífico Tropical aprueba por escrito mensajes y creatividades en una ronda semanal, y es responsable de que lo que se dice de sus productos cumpla la regulación sanitaria de Colombia.</li><li>Los cambios en la tienda los implementa su ingeniero. Kreativo Studio asesora y revisa; no desarrolla la tienda.</li><li>La fase 3 no está incluida en esta propuesta. Se diseña y cotiza aparte.</li></ol></div><div class="term-group"><h3>Relación</h3><ol start="17"><li>Contratación mínima de 6 meses a partir del inicio de la fase 1. Después, cualquiera de las partes puede terminar el servicio con 30 días de aviso por escrito.</li><li>Las creatividades y textos desarrollados para el proyecto son de Pacífico Tropical una vez pagados. La metodología y las herramientas de Kreativo Studio siguen siendo de Kreativo Studio.</li><li>Aplica el acuerdo de confidencialidad firmado entre las partes. Solo se manejan métricas agregadas, sin datos personales de sus clientes.</li><li>El esquema de cobro se revisa de común acuerdo al cerrar la fase 2.</li></ol></div></div></section>
 
 <section><h2><span class="n">11</span>Lo que necesitamos de ustedes</h2>
 <div class="card"><ol class="q">
