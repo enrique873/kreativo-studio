@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pacífico Tropical · Propuesta Kreativo Studio</title>
+<link rel="icon" type="image/svg+xml" href="https://www.kreativostudio.com/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--alt:#F5F5F7;--line:#E8E8ED;--mid:#86868B;--ink:#1D1D1F;--title:#0A0A0A;--cyan:#00C8CA;--cyan-ink:#008E90;--cyan-soft:rgba(0,200,202,.08);--card:#FFFFFF;--red:#C4314B;--red-soft:rgba(196,49,75,.08);--amber:#A86A00;--amber-soft:rgba(232,160,0,.12);--logo-box:#1D1D1F;--logo-word:#1D1D1F;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0A0A0A;--alt:#141416;--line:rgba(255,255,255,.12);--mid:rgba(255,255,255,.55);--ink:#F5F5F7;--title:#FFFFFF;--cyan-ink:#00C8CA;--cyan-soft:rgba(0,200,202,.12);--card:#141416;--red:#FF6B81;--red-soft:rgba(255,107,129,.12);--amber:#F2B544;--amber-soft:rgba(242,181,68,.14);--logo-box:rgba(255,255,255,.08);--logo-word:#FFFFFF;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0A0A0A;--alt:#141416;--line:rgba(255,255,255,.12);--mid:rgba(255,255,255,.55);--ink:#F5F5F7;--title:#FFFFFF;--cyan-ink:#00C8CA;--cyan-soft:rgba(0,200,202,.12);--card:#141416;--red:#FF6B81;--red-soft:rgba(255,107,129,.12);--amber:#F2B544;--amber-soft:rgba(242,181,68,.14);--logo-box:rgba(255,255,255,.08);--logo-word:#FFFFFF;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-weight:400;line-height:1.45;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Josefin Sans',sans-serif;font-weight:700;letter-spacing:-.02em;color:var(--title)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .ks{width:36px;height:36px;border-radius:8px;background:var(--logo-box);display:flex;align-items:center;justify-content:center;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:14px;letter-spacing:.28px;color:#00C8CA}
+.logo .wm{font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:15px;letter-spacing:.6px;text-transform:uppercase;color:var(--logo-word)}
+.themebtn{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:100px;padding:6px 14px;font:500 13px 'DM Sans',sans-serif;cursor:pointer}
+header{padding:36px 0 8px;background:radial-gradient(600px 220px at 15% 0%,rgba(0,200,202,.11),transparent 70%)}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan-ink)}
+header h1{font-size:clamp(30px,5vw,44px);margin:6px 0 4px}
+header p{color:var(--mid);font-size:15px}
+section{padding:26px 0}
+section>h2{font-size:22px;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+section>h2 .n{width:26px;height:26px;border-radius:8px;background:var(--cyan-soft);color:var(--cyan-ink);font-size:14px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+h3.sub{font-size:16px;margin:18px 0 8px}
+.grid{display:grid;gap:12px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card p{font-size:14.5px}
+.card p+p{margin-top:8px}
+.alt{background:var(--alt)}
+.due .when{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:26px;color:var(--title);letter-spacing:-.02em}
+.due .what{font-size:15px;margin-top:4px}
+.due .who{font-size:13px;color:var(--mid);margin-top:8px}
+.due.hot{border-color:var(--red);background:var(--red-soft)}
+.pill{display:inline-block;font-size:11px;font-weight:500;padding:3px 9px;border-radius:100px;background:var(--cyan-soft);color:var(--cyan-ink);letter-spacing:.02em;white-space:nowrap}
+.pill.red{background:var(--red-soft);color:var(--red)}
+.pill.amb{background:var(--amber-soft);color:var(--amber)}
+.pill.pur{background:rgba(124,108,242,.12);color:#6A5AE0}
+:root[data-theme=dark] .pill.pur{color:#A99FFF}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pill.pur{color:#A99FFF}}
+.pill.gray{background:var(--alt);color:var(--mid);border:1px solid var(--line)}
+.stages{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.st{flex:1;min-width:104px;text-align:center;font-size:12.5px;padding:12px 6px;border-radius:10px;background:var(--alt);color:var(--mid);border:1px solid var(--line)}
+.st.done{color:var(--ink)}
+.st.done::before{content:'✓ ';color:var(--cyan-ink)}
+.st.now{background:var(--title);color:var(--bg);border-color:var(--title);font-weight:500}
+.block{display:grid;grid-template-columns:1fr 24px 1fr;align-items:center;gap:8px}
+.block .arrow{text-align:center;color:var(--cyan-ink);font-size:18px}
+.block .k{font-size:12px;color:var(--mid);margin-bottom:2px}
+.block .v{font-size:15px}
+.blk{border-left:3px solid var(--red)}
+.who-h{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:16px;color:var(--title);display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
+.who-h small{font:400 12px 'DM Sans',sans-serif;color:var(--mid)}
+.task{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}
+.task:first-of-type{border-top:0}
+.task input{appearance:none;-webkit-appearance:none;width:20px;height:20px;border:1.5px solid var(--mid);border-radius:6px;flex:none;margin-top:1px;cursor:pointer;display:grid;place-content:center}
+.task input:checked{background:var(--cyan);border-color:var(--cyan)}
+.task input:checked::after{content:'✓';color:#0A0A0A;font-size:13px;font-weight:700}
+.task .t{font-size:14.5px}
+.task.done .t{text-decoration:line-through;color:var(--mid)}
+.task .meta{font-size:12px;color:var(--mid);margin-top:2px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.task .meta .d{font-weight:500;color:var(--ink)}
+.task.late .meta .d{color:var(--red)}
+ol.q{list-style:none;counter-reset:q}
+ol.q li{counter-increment:q;display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+ol.q li:first-child{border-top:0}
+ol.q li::before{content:counter(q);flex:none;width:24px;height:24px;border-radius:8px;background:var(--cyan-soft);color:var(--cyan-ink);font:700 13px 'Josefin Sans',sans-serif;display:flex;align-items:center;justify-content:center}
+.fix{display:flex;gap:10px;font-size:14.5px;padding:10px 0;border-top:1px solid var(--line)}
+.fix:first-child{border-top:0}
+.fix b{font-weight:500}
+.fix .ar{color:var(--cyan-ink);flex:none}
+.tl{position:relative;padding-left:22px}
+.tl::before{content:'';position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl .e{position:relative;padding:7px 0;display:flex;gap:12px;font-size:14.5px}
+.tl .e::before{content:'';position:absolute;left:-21px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--mid)}
+.tl .e.past::before{background:var(--mid)}
+.tl .e.today::before{background:var(--cyan);border-color:var(--cyan)}
+.tl .e.key::before{border-color:var(--cyan)}
+.tl .date{width:96px;flex:none;font-weight:500}
+.tl .e.past{color:var(--mid)}
+.legend{font-size:12px;color:var(--mid);display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.note{font-size:12.5px;color:var(--mid);margin-top:8px}
+.sync{font-size:12px;color:var(--mid)}
+footer{padding:30px 0 50px;color:var(--mid);font-size:12px;border-top:1px solid var(--line);margin-top:20px}
+a{color:var(--cyan-ink)}
+table.tb{width:100%;border-collapse:collapse;font-size:14px}
+.tb th{text-align:left;font-weight:500;font-size:12px;color:var(--mid);text-transform:uppercase;letter-spacing:.06em;padding:8px 10px;border-bottom:1px solid var(--line)}
+.tb td{padding:10px;border-top:1px solid var(--line);vertical-align:top}
+.tb tr:nth-child(2) td{border-top:0}
+.tb tr.hl td{background:var(--cyan-soft)}
+.tb td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);font-weight:500;margin-bottom:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.big{font-size:17px;line-height:1.45}
+.bar100{display:flex;height:34px;border-radius:10px;overflow:hidden;gap:2px}
+.bar100>div{display:flex;align-items:center;justify-content:center;min-width:0}
+.bar100 span{font-size:12px;font-weight:500;color:#0A0A0A;white-space:nowrap;overflow:hidden;padding:0 4px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.mix{display:flex;flex-direction:column;gap:10px;margin-bottom:6px}
+.mrow{display:grid;grid-template-columns:150px 1fr 150px;gap:12px;align-items:center}
+.ml{font-size:14px;font-weight:500}
+.mt{height:14px;background:var(--alt);border-radius:7px;overflow:hidden}
+.mt>div{height:100%;border-radius:7px}
+.mv{font-size:13px;color:var(--mid);text-align:right}
+@media (max-width:700px){.block{grid-template-columns:1fr}.block .arrow{transform:rotate(90deg);text-align:left}
+table.tb,.tb tbody,.tb tr,.tb td{display:block;width:100%}.tb th{display:none}.tb tr{border-top:1px solid var(--line);padding:8px 0}.tb td{border:0;padding:3px 0}.tb td.num{text-align:left}.tb tr:first-child{display:none}
+.mrow{grid-template-columns:1fr}.bar100 .nm{display:none}.mv{text-align:left}}
+.kpi{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em;color:var(--title)}
+.cmpv{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:24px;color:var(--title);margin-bottom:2px}
+.cmp.bad{border-color:var(--red)}.cmp.good{border-color:var(--cyan)}
+.wr{display:grid;grid-template-columns:150px 1fr 96px;gap:10px;align-items:center;padding:5px 0;font-size:13.5px}
+.wt{position:relative;height:22px;background:var(--alt);border-radius:6px;overflow:hidden}
+.wb{position:absolute;top:0;bottom:0;border-radius:6px}
+.wb.in{background:var(--title)}.wb.out{background:var(--red);opacity:.75}.wb.res{background:var(--cyan)}.wb.neg{background:var(--red)}
+.wv{text-align:right;font-variant-numeric:tabular-nums;font-weight:500}.wv.out,.wv.neg{color:var(--red)}.wv.res{color:var(--cyan-ink)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:100px;padding:3px}
+.seg button{border:0;background:transparent;color:var(--mid);font:500 13px 'DM Sans',sans-serif;padding:6px 16px;border-radius:100px;cursor:pointer}
+.seg button.on{background:var(--title);color:var(--bg)}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.ctl label{display:flex;flex-direction:column;gap:6px;font-size:12px;color:var(--mid);text-transform:uppercase;letter-spacing:.06em;font-weight:500}
+.ctl output{font:700 18px 'Josefin Sans',sans-serif;color:var(--title);text-transform:none;letter-spacing:-.01em}
+.ctl input[type=range]{accent-color:#00C8CA;width:100%}
+.ctl select{font:400 14px 'DM Sans',sans-serif;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-transform:none;letter-spacing:0}
+.sem.good{border-color:var(--cyan)}.sem.amb{border-color:var(--amber);background:var(--amber-soft)}.sem.bad{border-color:var(--red);background:var(--red-soft)}
+@media (max-width:640px){.wr{grid-template-columns:96px 1fr 78px;font-size:12px}}
+.mini{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:6px 0;border-top:1px solid var(--line)}.mini:first-of-type{margin-top:10px}.mini b{font-weight:500}
+.split .sp{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:14px;border-radius:10px;overflow:hidden}
+.split .sp>div{background:var(--cyan-soft);padding:12px 14px;display:flex;justify-content:space-between;align-items:center}
+.split .sp span{font-size:13px;color:var(--mid)}.split .sp b{font:700 20px 'Josefin Sans',sans-serif;color:var(--cyan-ink)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-bottom:6px}
+.st2{background:var(--alt);border-radius:10px;padding:12px;font-size:13.5px;display:flex;gap:10px;align-items:flex-start}
+.st2 b{flex:none;width:24px;height:24px;border-radius:8px;background:var(--cyan-soft);color:var(--cyan-ink);font:700 13px 'Josefin Sans',sans-serif;display:flex;align-items:center;justify-content:center}
+
+.chartbox{margin:6px 0 4px}.chartbox svg{display:block;overflow:visible}.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mid);margin-bottom:6px}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+details.tbl{margin-top:14px}details.tbl summary{cursor:pointer;color:var(--cyan-ink);font-size:14px;font-weight:500;padding:6px 0}
+.ctl .seg{align-self:flex-start}
+.cop{font:400 12px "DM Sans",sans-serif;color:var(--mid)}
+
+
+.hero{padding:64px 0 28px;background:radial-gradient(700px 300px at 15% 0%,rgba(0,200,202,.11),transparent 70%)}
+.hero h1{font-size:clamp(36px,7vw,64px);line-height:1.02;margin:10px 0 14px}
+.lead{font-size:clamp(17px,2.4vw,21px);font-weight:300;color:var(--ink);max-width:640px}
+.by{color:var(--mid);font-size:14px;margin-top:14px}
+.phase h3,.step h3{font-size:18px;margin:8px 0 2px}
+.phase .when{color:var(--cyan-ink);font-size:13px;font-weight:500;margin-bottom:6px}
+.phase p,.step p,.lvl p{font-size:14.5px;color:var(--mid)}
+.phase.on,.lvl.on{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan) inset}
+.pn,.sn{width:30px;height:30px;border-radius:8px;background:var(--cyan-soft);color:var(--cyan-ink);font:700 15px 'Josefin Sans',sans-serif;display:flex;align-items:center;justify-content:center}
+.lvl .amt{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:30px;letter-spacing:-.02em;color:var(--title)}
+.lvl .cur{font-size:13px;color:var(--mid);margin-bottom:8px}
+.bar100 .nm{font-style:normal}
+.cta{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.btn{background:var(--title);color:var(--bg);text-decoration:none;font:500 15px 'DM Sans',sans-serif;padding:12px 22px;border-radius:100px}
+
+
+nav .wrap{position:relative}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a{font-size:14px;text-decoration:none;color:var(--ink);opacity:.75}
+.nav-links a:hover{opacity:1;color:var(--cyan-ink)}
+.nav-links a.nav-cta{background:var(--title);color:var(--bg);padding:8px 18px;border-radius:100px;opacity:1;font-weight:500;font-size:13px}
+.nav-toggle{display:none;width:40px;height:40px;border:0;background:transparent;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s,opacity .2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:900px){.nav-toggle{display:flex}.nav-links{position:absolute;top:60px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 20px;display:none}.nav-links.open{display:flex}.nav-links a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}.nav-links a.nav-cta{margin-top:14px;text-align:center;border-bottom:0}}
+.valid{font-size:14px;color:var(--cyan-ink);font-weight:500;margin-top:10px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
+.btn2{color:var(--ink);text-decoration:none;font:500 15px 'DM Sans',sans-serif;padding:11px 20px;border-radius:100px;border:1px solid var(--line)}
+.role h3{font-size:17px;margin:8px 0 4px}.role p{color:var(--mid)}
+.rn{font:700 13px 'Josefin Sans',sans-serif;color:var(--cyan-ink);letter-spacing:.06em}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.term-group{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:10px;align-content:start;break-inside:avoid}
+.term-group h3{font-size:17px}
+.term-group ol{padding-left:22px;display:grid;gap:9px}
+.term-group li{font-size:14.5px;padding-left:4px}
+.term-group li b{font-weight:500}
+.term-group li::marker{color:var(--cyan-ink);font-weight:600}
+@media (max-width:768px){.terms{grid-template-columns:1fr}}
+@media print{
+@page{margin:36px 0}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+nav,.hero-actions,.pdf-btn,.nav-toggle,.cta .btn{display:none!important}
+.hero{padding:32px 0 16px}
+.card,.term-group,.phase,.lvl,.role,.fix,ol.q li,.tl .e{break-inside:avoid}
+h2,h3,.k{break-after:avoid;break-inside:avoid}
+
+#siguiente{break-inside:avoid}
+}
+
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="https://kreativostudio.com" target="_blank" rel="noopener" aria-label="Kreativo Studio"><span class="ks">KS</span><span class="wm">Kreativo Studio</span></a>
+<button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+<ul class="nav-links" id="navLinks"><li><a href="#plan">Plan</a></li><li><a href="#medios">Medios</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#inversion">Inversión</a></li><li><a href="#terminos">Términos</a></li><li><a class="nav-cta" href="#siguiente">Siguiente paso</a></li></ul></div></nav>
+<header class="hero"><div class="wrap"><div class="eyebrow">Propuesta · Noviembre 2026</div><h1>Pacífico Tropical<br>en Colombia</h1><p class="lead">Un plan por fases para lanzar la tienda, encontrar qué vende y hacerla rentable, con la inversión justa en cada momento.</p><p class="by">Kreativo Studio · con Hado International Service Group</p><p class="valid">Vigente hasta el 30 de diciembre de 2026</p><div class="hero-actions"><a class="btn" href="#plan">Ver el plan</a><a class="btn2" href="#inversion">Inversión →</a><a class="btn2 pdf-btn" href="pacifico-tropical-4czz6.pdf" download="Propuesta Pacífico Tropical - Kreativo Studio.pdf">Descargar PDF ↓</a></div></div></header>
+<div class="wrap">
+
+<section><h2><span class="n">1</span>Lo que entendimos</h2>
+<div class="grid g4">
+<div class="card"><div class="k">La visión</div><p class="big">Ser el ecommerce de skincare coreano más grande de Latinoamérica: el puente entre Corea y el trópico.</p></div>
+<div class="card"><div class="k">El arranque</div><p class="big">Un piloto en Colombia, con marcas coreanas exclusivas primero y la marca propia después.</p></div>
+<div class="card"><div class="k">La forma</div><p class="big">Crecer por etapas, con presupuestos sanos, y con su equipo creativo dentro del proceso.</p></div>
+<div class="card"><div class="k">Lo que buscan de nosotros</div><p class="big">Un socio que piense el negocio con ustedes, no solo un proveedor de anuncios.</p></div>
+</div></section>
+
+<section><h2><span class="n">2</span>Lo que vimos en el concepto</h2>
+<div class="grid g2">
+<div class="card"><div class="k">Lo que ya está muy bien</div>
+<div class="fix"><span class="ar">✓</span><div>Una identidad clara y premium: el gradiente entre el norte y el trópico cuenta la historia sola.</div></div>
+<div class="fix"><span class="ar">✓</span><div>"The Beauty of Linking Worlds" funciona en cualquier idioma.</div></div>
+<div class="fix"><span class="ar">✓</span><div>Contenidos como "cómo armar una rutina coreana en clima húmedo": ese es el ángulo que diferencia la tienda.</div></div>
+</div>
+<div class="card"><div class="k">Lo que recomendamos ajustar antes de pautar</div>
+<div class="fix"><span class="ar">→</span><div><b>Precios en pesos colombianos.</b> La moneda local es de lo que más pesa en la conversión.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Menú, botones y fichas en español neutro.</b> El lema se queda en inglés como marca.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Entrega visible desde la ficha.</b> "De Seúl a tu casa" convence más cuando el cliente sabe que le llega en pocos días.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Precio pensado contra todo el mercado.</b> Las marcas coreanas también se consiguen en cadenas locales y en tiendas internacionales.</div></div>
+</div>
+</div></section>
+
+<section id="plan"><h2><span class="n">3</span>El plan, por fases</h2>
+<p class="note" style="margin:-6px 0 14px">Pasamos de una fase a la siguiente cuando se cumplen sus metas, no cuando llega una fecha. Así cada peso se invierte cuando ya tiene con qué rendir.</p>
+<div class="grid g4">
+<div class="card phase"><div class="pn">0</div><h3>Preparación</h3><p class="when">Diciembre 2026</p><p>Tienda lista para vender y medir. Sin pauta: diciembre es el mes más caro para anunciar.</p></div>
+<div class="card phase on"><div class="pn">1</div><h3>Descubrimiento</h3><p class="when">Enero a marzo 2027</p><p>Encontramos qué públicos, productos y mensajes llevan al carrito. La marca propia entra en febrero.</p></div>
+<div class="card phase on"><div class="pn">2</div><h3>Conversión y crecimiento</h3><p class="when">Abril a diciembre 2027</p><p>Optimizamos a venta y sumamos canales para que la tienda sea rentable.</p></div>
+<div class="card phase"><div class="pn">3</div><h3>Escala</h3><p class="when">2028 en adelante</p><p>Creadores, afiliados, recompra, marketplaces y, después, un segundo país.</p></div>
+</div>
+<div class="card" style="margin-top:12px;border-color:var(--cyan)"><div class="k">Alcance de esta propuesta</div>
+<p class="big">Esta propuesta y el equipo que la opera están diseñados para las <b style="font-weight:500">fases 0, 1 y 2</b>.</p>
+<p class="note">La fase 3 necesita más especialistas (creadores, afiliados, CRM y marketplaces) y una inversión mayor. La diseñamos y cotizamos juntos cuando la fase 2 cumpla sus metas.</p></div>
+</section>
+
+<section><h2><span class="n">4</span>Qué hacemos en cada fase</h2>
+<div class="grid g3">
+<div class="card"><div class="k">Fase 0 · Preparación</div>
+<div class="fix"><span class="ar">✓</span><div>Revisamos la tienda y le entregamos a su ingeniero la lista de cambios (sección 5).</div></div>
+<div class="fix"><span class="ar">✓</span><div>Medición completa, de ver un producto hasta la compra.</div></div>
+<div class="fix"><span class="ar">✓</span><div>Catálogo conectado a Meta y Google, cuentas y accesos.</div></div>
+<div class="fix"><span class="ar">✓</span><div>Primer paquete de piezas con su equipo.</div></div>
+<p class="note"><b style="font-weight:500">Pasamos a la fase 1 cuando:</b> la tienda está en pesos y en español, la medición funciona con una compra de prueba y el inventario está en Colombia.</p></div>
+<div class="card"><div class="k">Fase 1 · Descubrimiento</div>
+<div class="fix"><span class="ar">✓</span><div><b>Meta:</b> donde se descubre una marca nueva. Optimizamos a "agregar al carrito" para que el sistema aprenda rápido y barato.</div></div>
+<div class="fix"><span class="ar">✓</span><div><b>Google búsqueda:</b> capturamos a quien ya busca protector solar coreano, sérum o las marcas.</div></div>
+<div class="fix"><span class="ar">✓</span><div>Primeras mejoras de la tienda con los datos: fichas, kits, envío.</div></div>
+<p class="note"><b style="font-weight:500">Pasamos a la fase 2 cuando:</b> las campañas salen de aprendizaje, el costo por carrito se estabiliza y sabemos qué públicos y productos ganan. Mínimo 8 semanas.</p></div>
+<div class="card"><div class="k">Fase 2 · Conversión y crecimiento</div>
+<div class="fix"><span class="ar">✓</span><div><b>Meta:</b> optimizado a compra y con catálogo dinámico para quien vio productos o dejó el carrito.</div></div>
+<div class="fix"><span class="ar">✓</span><div><b>Google Shopping y Performance Max:</b> los productos ganadores, frente a quien ya quiere comprar.</div></div>
+<div class="fix"><span class="ar">✓</span><div><b>Programática:</b> volvemos a encontrar a sus visitantes y a gente parecida a sus compradores, fuera de Meta y Google.</div></div>
+<div class="fix"><span class="ar">✓</span><div><b>Recompra:</b> mensajes de carrito abandonado y bienvenida por email y WhatsApp; kits de rutina para subir el ticket.</div></div>
+<p class="note"><b style="font-weight:500">Pasamos a la fase 3 cuando:</b> la tienda lleva 3 meses vendiendo lo suficiente para pagar medios y operación.</p></div>
+</div></section>
+
+<section><h2><span class="n">5</span>Antes de pautar: la tienda</h2>
+<div class="card"><p class="note" style="margin:0 0 6px">Su ingeniero ya construye la tienda. Nosotros le entregamos la lista y revisamos cada punto.</p>
+<div class="fix"><span class="ar">✓</span><div>Colombia en pesos colombianos, con impuestos incluidos en el precio.</div></div>
+<div class="fix"><span class="ar">✓</span><div>Español neutro y fichas con todas las formas de llamar a un producto (pestañina, rímel, máscara).</div></div>
+<div class="fix"><span class="ar">✓</span><div>Tipo de piel, clima y paso de la rutina en cada ficha.</div></div>
+<div class="fix"><span class="ar">✓</span><div>Tiempo de entrega visible e inventario de Colombia configurado.</div></div>
+<div class="fix"><span class="ar">✓</span><div>Medición completa: Google Analytics, Meta y Google Ads, desde ver un producto hasta la compra.</div></div>
+<div class="fix"><span class="ar">✓</span><div>Catálogo conectado a Meta y Google para anuncios de producto.</div></div>
+<div class="fix"><span class="ar">✓</span><div>Rápida en celular y con pago en pocos pasos.</div></div>
+</div></section>
+
+<section><h2><span class="n">6</span>A quién le vamos a hablar</h2>
+<div class="card"><table class="tb">
+<tr><th>Público</th><th>Qué probamos</th></tr>
+<tr><td>Mujeres de 18 a 34 que siguen el K-beauty, en Bogotá, Medellín, Cali, Barranquilla y Bucaramanga</td><td>Marcas exclusivas, rutinas, novedades</td></tr>
+<tr><td>Millennials de 30 a 45</td><td>Prevención y antiedad</td></tr>
+<tr><td>Hombres de 20 a 40</td><td>Rutina básica y simple</td></tr>
+<tr><td>De 45 a 65</td><td>Cuidado y recuperación de la piel</td></tr>
+<tr><td>De 14 a 17</td><td>Sin anuncios dirigidos: los alcanzamos en la fase 3 con creadores y contenido orgánico</td></tr>
+</table></div></section>
+
+<section id="medios"><h2><span class="n">7</span>Inversión en medios por fase</h2>
+<div class="grid g3">
+<div class="card lvl"><div class="k">Fase 1 · Descubrimiento</div><div class="amt">13 M COP</div><div class="cur">al mes · ≈ $76,400 MXN</div><p>Meta 80 % y Google 20 %. Enero arranca con 7.7 M COP, solo con las marcas de tracción.</p></div>
+<div class="card lvl on"><div class="k">Fase 2 · Conversión y crecimiento</div><div class="amt">29 M COP</div><div class="cur">al mes · ≈ $170,600 MXN</div><p>Meta 69 %, Google 17 % y programática 14 %.</p></div>
+<div class="card lvl"><div class="k">Fase 3 · Escala</div><div class="amt">Desde 41 M COP</div><div class="cur">al mes · ≈ $240,600 MXN</div><p>Se suman creadores, afiliados y marketplaces. Se define al llegar.</p></div>
+</div>
+<div class="card" style="margin-top:12px"><div class="k">Por qué estos montos</div>
+<div class="fix"><span class="ar">→</span><div><b>Son el mínimo para que las plataformas aprendan.</b> Meta necesita unos 50 resultados por semana en cada grupo de anuncios para optimizar. Con menos, gasta pero no aprende.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>La fase 1 es una inversión.</b> Su objetivo es aprender qué vende, no recuperar todo lo invertido. La rentabilidad se construye en la fase 2.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Su meta de ventas sale de su catálogo.</b> Con los precios y lo que les deja cada producto calculamos juntos cuánto hay que vender para que la tienda pague medios y operación, y ese es el número que perseguimos en la fase 2.</div></div>
+<p class="note">La inversión en medios se paga directo a las plataformas. Si deciden invertir más, escalamos lo que esté funcionando.</p></div>
+</section>
+
+<section id="equipo"><h2><span class="n">8</span>El equipo: 9 funciones a su servicio</h2>
+<p class="note" style="margin:-6px 0 14px">Detrás de su tienda trabaja un equipo con estas funciones, coordinado por un solo líder y con un solo punto de contacto para ustedes.</p>
+<div class="grid g3"><div class="card role"><div class="rn">01</div><h3>Liderazgo de cuenta</h3><p>Estrategia, plan de cada mes, revisión semanal de campañas y junta mensual de resultados con ustedes.</p></div><div class="card role"><div class="rn">02</div><h3>Ejecutivo de cuenta</h3><p>Su contacto diario: seguimiento, aprobaciones y respuesta rápida.</p></div><div class="card role"><div class="rn">03</div><h3>Paid media</h3><p>Arma, opera y optimiza las campañas en Meta, Google y programática, con el catálogo conectado.</p></div><div class="card role"><div class="rn">04</div><h3>Copywriting</h3><p>Textos de anuncios en español neutro, con las palabras con que cada país busca sus productos.</p></div><div class="card role"><div class="rn">05</div><h3>Adaptación creativa</h3><p>Lleva las piezas maestras de su equipo a cada formato: unas 24 al mes, con una ronda de cambios.</p></div><div class="card role"><div class="rn">06</div><h3>Analítica y medición</h3><p>Medición completa, lectura del embudo y reporte mensual: dónde se cae la venta y qué hacer.</p></div><div class="card role"><div class="rn">07</div><h3>Growth y conversión de la tienda</h3><p>Auditoría de la tienda y lista de mejoras para su ingeniero: fichas, pago, velocidad, colecciones.</p></div><div class="card role"><div class="rn">08</div><h3>Merchandising y calendario comercial</h3><p>Qué producto empujar cada mes, kits de rutina, promociones y el lanzamiento de la marca propia.</p></div><div class="card role"><div class="rn">09</div><h3>CRM y recompra</h3><p>Diseño de los flujos de email y WhatsApp: bienvenida, carrito abandonado y reposición de la rutina.</p></div></div>
+<div class="card" style="margin-top:12px"><div class="k">Creatividad, juntos</div>
+<div class="fix"><span class="ar">→</span><div>Su equipo, con Felipe como director creativo, define la identidad y las piezas maestras.</div></div>
+<div class="fix"><span class="ar">→</span><div>Nosotros las adaptamos, probamos variantes y los datos nos dicen qué escalar. Una ronda de aprobación por semana para no frenar la pauta.</div></div>
+<p class="note">Estas funciones cubren las fases 0 a 2. No incluyen producción de video nueva, fotografía ni bancos de imágenes.</p></div>
+</section>
+
+<section id="inversion"><h2><span class="n">9</span>Cómo nos asociamos</h2>
+<div class="card"><p class="note" style="margin:0 0 10px">Un fijo parejo para que la operación esté cubierta, y una parte variable para crecer con ustedes cuando las ventas despeguen.</p>
+<table class="tb">
+<tr><th>Concepto</th><th>Qué incluye</th><th class="num">MXN</th></tr>
+<tr><td>Arranque</td><td>Pago único en diciembre. Fase 0 completa: revisión de la tienda y lista para su ingeniero, medición, cuentas y catálogo conectado.</td><td class="num">$35,300<br><span class="note">≈ 6 M COP</span></td></tr>
+<tr class="hl"><td>Gestión mensual</td><td>Las 9 funciones del equipo en las fases 1 y 2: estrategia, operación de campañas, adaptación de piezas, asesoría de la tienda y reporte. Igual todos los meses.</td><td class="num">$60,000 al mes<br><span class="note">≈ 10.2 M COP</span></td></tr>
+<tr class="hl"><td>Crecimiento compartido</td><td>El mes en que la tienda venda más de $375,000 MXN (≈ 63.8 M COP), en lugar de la gestión mensual se cobra $30,000 + 8 % de las ventas netas (sin IVA, envío ni devoluciones). Siempre se cobra el mayor de los dos.</td><td class="num">Variable</td></tr>
+<tr><td>Medios</td><td>Se pagan directo a Meta, Google y las plataformas de programática.</td><td class="num">Según fase</td></tr>
+</table>
+<p class="note">Montos sin IVA. Facturamos mensualmente desde México en pesos mexicanos. La retención en la fuente que aplique en Colombia corre por su cuenta; su contador puede revisar si aplica una tarifa menor por el convenio entre México y Colombia. Revisamos el esquema juntos al cerrar la fase 2.</p></div>
+</section>
+
+<section id="terminos"><h2><span class="n">10</span>Condiciones de la propuesta</h2>
+<p class="note" style="margin:-6px 0 14px">Esta propuesta tiene una vigencia de 30 días naturales a partir de su envío, el 30 de noviembre de 2026, y es válida hasta el 30 de diciembre de 2026.</p>
+<div class="terms"><div class="term-group"><h3>Precios y facturación</h3><ol start="1"><li>Precios en pesos mexicanos (MXN), sin impuestos. Las cifras en pesos colombianos (COP) son solo una referencia, calculadas a 170 COP por MXN.</li><li>Kreativo Studio factura desde México, en MXN. Los pagos deben recibirse completos: el tipo de cambio y las comisiones bancarias de envío corren por cuenta de Pacífico Tropical.</li><li>Cualquier retención o impuesto que aplique en Colombia sobre estos pagos corre por cuenta de Pacífico Tropical y no reduce el monto que recibe Kreativo Studio.</li><li>El arranque se paga al aceptar la propuesta, antes de iniciar la fase 0.</li><li>La gestión mensual se factura al inicio de cada mes y se paga dentro de los 10 días naturales siguientes.</li></ol></div><div class="term-group"><h3>Crecimiento compartido</h3><ol start="6"><li>Ventas netas son las ventas del ecommerce de Pacífico Tropical, sin IVA, costos de envío, devoluciones ni cancelaciones.</li><li>Las ventas del mes se toman del reporte de Shopify. Pacífico Tropical da acceso de lectura para conciliarlas, y el monto variable se factura al mes siguiente.</li><li>Cada mes se cobra el mayor entre la gestión mensual y el esquema variable, nunca los dos.</li></ol></div><div class="term-group"><h3>Inversión en medios</h3><ol start="9"><li>Los medios los paga Pacífico Tropical directo a las plataformas con su propio método de pago, y son adicionales a nuestros honorarios.</li><li>El monto de cada fase lo aprueba Pacífico Tropical por escrito. Kreativo Studio no lo excede sin autorización.</li><li>Las cuentas publicitarias, la medición y el catálogo quedan a nombre de Pacífico Tropical. Sus datos son suyos.</li></ol></div><div class="term-group"><h3>Fases, arranque y aprobaciones</h3><ol start="12"><li>La gestión mensual empieza con la fase 1. El paso de una fase a otra se decide entre ambas partes con base en las metas de cada fase.</li><li><b>Ventana de arranque.</b> Si el inicio de la fase 1 se recorre más de 60 días naturales después de aceptar la propuesta por causas ajenas a Kreativo Studio (tienda, inventario o accesos), cualquiera de las partes puede revisar estos términos.</li><li>Pacífico Tropical aprueba por escrito mensajes y creatividades en una ronda semanal, y es responsable de que lo que se dice de sus productos cumpla la regulación sanitaria de Colombia.</li><li>Los cambios en la tienda los implementa su ingeniero. Kreativo Studio asesora y revisa; no desarrolla la tienda.</li><li>La fase 3 no está incluida en esta propuesta. Se diseña y cotiza aparte.</li></ol></div><div class="term-group"><h3>Relación</h3><ol start="17"><li>Contratación mínima de 6 meses a partir del inicio de la fase 1. Después, cualquiera de las partes puede terminar el servicio con 30 días de aviso por escrito.</li><li>Las creatividades y textos desarrollados para el proyecto son de Pacífico Tropical una vez pagados. La metodología y las herramientas de Kreativo Studio siguen siendo de Kreativo Studio.</li><li>Aplica el acuerdo de confidencialidad firmado entre las partes. Solo se manejan métricas agregadas, sin datos personales de sus clientes.</li><li>El esquema de cobro se revisa de común acuerdo al cerrar la fase 2.</li></ol></div></div></section>
+
+<section><h2><span class="n">11</span>Lo que necesitamos de ustedes</h2>
+<div class="card"><ol class="q">
+<li>Catálogo con precio de venta, costo e inventario por producto. Con esto calculamos su meta de ventas.</li>
+<li>Presentación de la marca propia: nombre, líneas y precios.</li>
+<li>Fecha de llegada de la mercancía y desde dónde se despacha.</li>
+<li>Confirmar la inversión en medios de las fases 1 y 2.</li>
+<li>Acceso de colaborador en Shopify y el contacto de su ingeniero.</li>
+<li>Pasarela de pago y transportadora que van a usar.</li>
+</ol></div></section>
+
+<section class="next" id="siguiente"><h2><span class="n">12</span>Siguientes pasos</h2>
+<div class="tl card">
+<div class="e today"><span class="date">Esta semana</span><span>Revisamos juntos esta propuesta y ajustamos lo que haga falta</span></div>
+<div class="e"><span class="date">Al aprobar</span><span>Fase 0: lista de la tienda, medición y primeras piezas con su equipo</span></div>
+<div class="e key"><span class="date">Enero 2027</span><span>Fase 1: pauta al aire en Colombia</span></div>
+<div class="e"><span class="date">Febrero 2027</span><span>Lanzamiento de la marca propia</span></div>
+<div class="e key"><span class="date">Abril 2027</span><span>Fase 2, si la fase 1 cumplió sus metas</span></div>
+</div>
+<div class="cta"><a class="btn" href="https://kreativostudio.com" target="_blank" rel="noopener">Conoce Kreativo Studio</a><span class="note">Gracias por la confianza, Felipe. Nos encantaría construir esto con ustedes.</span></div>
+</section>
+</div>
+<footer><div class="wrap">Kreativo Studio · Propuesta confidencial para Pacífico Tropical Holding SAS · Noviembre 2026</div></footer>
+<script>(function(){var t=document.getElementById('navToggle'),m=document.getElementById('navLinks');if(!t||!m)return;t.addEventListener('click',function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false')});m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');t.setAttribute('aria-expanded','false')}})})();</script>
+</body>
+</html>
