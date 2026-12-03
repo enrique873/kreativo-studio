@@ -370,6 +370,14 @@ input[type=range]{width:100%;accent-color:var(--cyan);height:30px;margin-top:6px
 .mbn .mast{font:700 clamp(30px,3.6vw,44px)/1 'Josefin Sans',sans-serif;color:#fff;letter-spacing:-.02em;padding:26px 0;border-top:1px solid var(--dline);border-bottom:1px solid var(--dline);margin:6px 0}
 .mbn .mast span{color:var(--cyan)}
 .lastcol{display:block;margin-top:auto;text-decoration:none;border:1px solid var(--dline);border-radius:12px;padding:18px;transition:.3s}.lastcol:hover{border-color:var(--cyan);transform:translateY(-3px)}.lastcol small{color:var(--soft);font-size:12.5px;display:block}.lastcol b{display:block;font:700 19px/1.25 'Josefin Sans',sans-serif;color:#fff;margin:6px 0}.lastcol span{font-size:14.5px;color:var(--soft)}.lastcol em{font-style:normal;color:var(--cyan);font-weight:500}
+.tl-badge{height:100%;border-radius:14px;background:var(--darker);color:#fff;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;justify-content:center;gap:10px;text-align:center;position:relative;overflow:hidden;transform:translateY(24px);opacity:.0;transition:transform .9s var(--ease),opacity .9s}
+.tl-badge::before{content:"";position:absolute;inset:-40% -20% auto auto;width:420px;height:420px;background:radial-gradient(circle,rgba(0,200,202,.18),transparent 62%)}
+.in .tl-badge{transform:none;opacity:1}
+.tl-top{font:600 13px 'Josefin Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;position:relative}
+.tl-ed{font-size:13px;color:var(--cyan);letter-spacing:.08em;position:relative}
+.tl-badge b{font:700 clamp(22px,2.6vw,30px)/1.15 'Josefin Sans',sans-serif;letter-spacing:-.02em;margin:10px auto;max-width:420px;position:relative}
+.tl-name{font:700 clamp(20px,2.2vw,24px) 'Josefin Sans',sans-serif;position:relative;padding-top:14px;border-top:1px solid var(--dline);margin:0 auto;min-width:60%}
+.tl-role{font-size:14px;color:var(--soft);position:relative}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.88);display:none;align-items:center;justify-content:center;padding:24px}
 .lb.show{display:flex;animation:fade .3s}
 .lb img{max-width:min(560px,100%);max-height:88vh;border-radius:12px}
@@ -589,10 +597,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <small>Revista Merca2.0 · Edición 2026</small>
       <h3>The List Marketing Leaders 2026</h3>
       <p>La edición anual que reconoce a los líderes que marcan el rumbo del marketing y el e-commerce en México y Latinoamérica. Nuestro fundador, Enrique Girón, forma parte de la lista.</p>
-      <div class="mags" id="mags">
-        <button aria-label="Ver anuncio del reconocimiento"><img src="/credenciales/thelist-anuncio.jpg" alt="Anuncio del reconocimiento de Enrique Girón en The List 2026" loading="lazy"></button>
-        <button aria-label="Ver perfil impreso en la revista"><img src="/credenciales/thelist-perfil.jpg" alt="Perfil de Enrique Girón impreso en The List 2026 de Merca2.0" loading="lazy"></button>
-      </div>
+      <div class="mags" id="mags"><div class="tl-badge">
+        <span class="tl-top">The List · Marketing Leaders</span>
+        <span class="tl-ed">Revista Merca2.0 · Edición 2026</span>
+        <b>Los líderes que mueven el marketing y el e-commerce en Latinoamérica</b>
+        <span class="tl-name">Enrique Girón</span>
+        <span class="tl-role">Fundador y CEO de Kreativo Studio</span>
+      </div></div>
     </div>
     <div class="rc mbn rv d2">
       <small>Columna de opinión</small>
