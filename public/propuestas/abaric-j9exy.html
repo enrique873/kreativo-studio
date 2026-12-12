@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta Abaric · Kreativo Studio</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="https://www.kreativostudio.com/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>:root{--bg:#FFFFFF;--alt:#F5F5F7;--line:#E8E8ED;--mid:#86868B;--ink:#1D1D1F;--title:#0A0A0A;--cyan:#00C8CA;--cyan-ink:#008E90;--cyan-soft:rgba(0,200,202,.08);--card:#FFFFFF;--red:#C4314B;--red-soft:rgba(196,49,75,.08);--amber:#A86A00;--amber-soft:rgba(232,160,0,.12);--pur:#6A5AE0;--logo-box:#1D1D1F;--logo-word:#1D1D1F;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0A0A0A;--alt:#141416;--line:rgba(255,255,255,.12);--mid:rgba(255,255,255,.55);--ink:#F5F5F7;--title:#FFFFFF;--cyan-ink:#00C8CA;--cyan-soft:rgba(0,200,202,.12);--card:#141416;--red:#FF6B81;--red-soft:rgba(255,107,129,.12);--amber:#F2B544;--amber-soft:rgba(242,181,68,.14);--pur:#A99FFF;--logo-box:rgba(255,255,255,.08);--logo-word:#FFFFFF;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0A0A0A;--alt:#141416;--line:rgba(255,255,255,.12);--mid:rgba(255,255,255,.55);--ink:#F5F5F7;--title:#FFFFFF;--cyan-ink:#00C8CA;--cyan-soft:rgba(0,200,202,.12);--card:#141416;--red:#FF6B81;--red-soft:rgba(255,107,129,.12);--amber:#F2B544;--amber-soft:rgba(242,181,68,.14);--pur:#A99FFF;--logo-box:rgba(255,255,255,.08);--logo-word:#FFFFFF;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-weight:400;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:'Josefin Sans',sans-serif;font-weight:700;letter-spacing:-.02em;color:var(--title);line-height:1.1}
+a{color:var(--cyan-ink)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .ks{width:36px;height:36px;border-radius:8px;background:var(--logo-box);display:flex;align-items:center;justify-content:center;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:14px;letter-spacing:.28px;color:#00C8CA}
+.logo .wm{font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:15px;letter-spacing:.6px;text-transform:uppercase;color:var(--logo-word)}
+.themebtn{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:100px;padding:8px 14px;font:500 13px 'DM Sans',sans-serif;cursor:pointer;min-height:40px}
+header{padding:36px 0 8px;background:radial-gradient(600px 220px at 15% 0%,rgba(0,200,202,.11),transparent 70%)}
+.eyebrow{font-size:13px;font-weight:500;color:var(--cyan-ink)}
+header h1{font-size:clamp(30px,5vw,44px);margin:6px 0 6px}
+header p{color:var(--mid);font-size:15px;max-width:760px}
+section{padding:26px 0}
+section>h2{font-size:22px;display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+section>h2 .n{width:26px;height:26px;border-radius:8px;background:var(--cyan-soft);color:var(--cyan-ink);font-size:14px;display:inline-flex;align-items:center;justify-content:center}
+.grid{display:grid;gap:12px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.due .when{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:26px;color:var(--title);letter-spacing:-.02em}
+.due .what{font-size:15px;margin-top:4px}
+.due .who{font-size:13px;color:var(--mid);margin-top:8px}
+.due.cy{border-color:var(--cyan);background:var(--cyan-soft)}
+.due.hot{border-color:var(--red);background:var(--red-soft)}
+.pill{display:inline-block;font-size:11px;font-weight:500;padding:3px 9px;border-radius:100px;background:var(--cyan-soft);color:var(--cyan-ink);white-space:nowrap}
+.pill.amb{background:var(--amber-soft);color:var(--amber)}
+.pill.pur{background:rgba(124,108,242,.12);color:var(--pur)}
+.pill.gray{background:var(--alt);color:var(--mid);border:1px solid var(--line)}
+.fix{display:flex;gap:10px;font-size:14.5px;padding:10px 0;border-top:1px solid var(--line)}
+.fix:first-child{border-top:0}
+.fix b{font-weight:500}
+.fix .ar{color:var(--cyan-ink);flex:none}
+.note{font-size:13px;color:var(--mid);margin-top:8px}
+.legend{font-size:12.5px;color:var(--mid);display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.k{font-size:13px;color:var(--mid);font-weight:500;margin-bottom:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.card p{font-size:14.5px}
+table.tb{width:100%;border-collapse:collapse;font-size:14px}
+.tb th{text-align:left;font-weight:500;font-size:12.5px;color:var(--mid);padding:8px 10px;border-bottom:1px solid var(--line)}
+.tb td{padding:10px;border-top:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}
+.tb tr:nth-child(2) td{border-top:0}
+.tb td.r,.tb th.r{text-align:right}
+.warn{border-left:3px solid #F2A93B}
+.src{font-size:14px;line-height:1.9}
+.seg{border-top:4px solid var(--c)}
+.s1{--c:#00C8CA}.s2{--c:#7C6CF2}.s3{--c:#F2A93B}.s4{--c:#86868B}
+.segt{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;color:var(--title);margin:4px 0 6px}
+.sega{font-size:13px;color:var(--mid);margin-top:8px}
+.pr{display:flex;flex-direction:column;gap:8px}
+.prow{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 92px;gap:12px;align-items:center;font-size:13.5px}
+.pt{height:12px;background:var(--alt);border-radius:6px;position:relative;overflow:visible}
+.pb{height:100%;border-radius:6px;background:var(--cyan)}
+.pb.lo{background:#F2A93B}
+.pv{text-align:right;font-variant-numeric:tabular-nums;font-weight:500}
+.th{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--red)}
+footer{padding:30px 0 50px;color:var(--mid);font-size:12.5px;border-top:1px solid var(--line);margin-top:20px}
+@media (max-width:700px){.prow{grid-template-columns:minmax(0,1fr) 80px}.pt{grid-column:1/3;grid-row:2}table.tb.stk,.stk tbody,.stk tr,.stk td{display:block;width:100%}.stk tr:first-child{display:none}.stk tr{border-top:1px solid var(--line);padding:8px 0}.stk td{border:0;padding:2px 0}.stk td.r{text-align:left}.stk td[data-l]::before{content:attr(data-l) ": ";color:var(--mid);font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.tb tr.hl td{background:var(--cyan-soft)}
+.bar100{display:flex;height:34px;border-radius:10px;overflow:hidden;gap:2px}
+.bar100>div{display:flex;align-items:center;justify-content:center}
+.bar100 span{font-size:12px;font-weight:500;color:#0A0A0A;white-space:nowrap;overflow:hidden;padding:0 4px}
+.mix{display:flex;flex-direction:column;gap:10px}
+.mrow{display:grid;grid-template-columns:170px minmax(0,1fr) 170px;gap:12px;align-items:center}
+.ml{font-size:14px;font-weight:500}.mt{height:14px;background:var(--alt);border-radius:7px;overflow:hidden}.mb{height:100%;border-radius:7px;background:var(--cyan)}
+.mv{font-size:13.5px;color:var(--mid);text-align:right;font-variant-numeric:tabular-nums}
+.big{font-size:17px}
+.ck{display:flex;gap:10px;font-size:14.5px;padding:8px 0;border-top:1px solid var(--line)}.ck:first-child{border-top:0}
+.ck .x{flex:none;width:22px;height:22px;border-radius:6px;display:grid;place-content:center;font-size:12px;font-weight:700}
+.ck .x.no{background:var(--red-soft);color:var(--red)}.ck .x.si{background:var(--cyan-soft);color:var(--cyan-ink)}.ck .x.pe{background:var(--amber-soft);color:var(--amber)}
+@media (max-width:700px){.mrow{grid-template-columns:110px minmax(0,1fr)}.mv{grid-column:1/3;text-align:left;margin-top:-6px}}
+.draft{background:rgba(242,169,59,.14);border:1px solid rgba(242,169,59,.5);color:var(--ink);border-radius:8px;padding:10px 14px;font-size:14px;margin-top:18px;display:inline-block}
+.mod{display:flex;flex-direction:column;gap:10px}.mod h3{font-size:20px;margin:0}
+.mod .price{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:22px}
+.mod .price small{font-family:'DM Sans',sans-serif;font-weight:400;font-size:13px;color:var(--mid)}
+.mod ul{margin:0;padding-left:0;list-style:none}.mod li{padding:4px 0 4px 22px;position:relative;font-size:15px}
+.mod li:before{content:'✓';position:absolute;left:0;color:var(--cyan-ink)}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.opt{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:100px;padding:8px 14px;font:500 14px 'DM Sans',sans-serif;cursor:pointer;min-height:40px}
+.opt.on{background:#1D1D1F;color:#fff;border-color:#1D1D1F}
+:root[data-theme=dark] .opt.on{background:#fff;color:#0A0A0A;border-color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .opt.on{background:#fff;color:#0A0A0A;border-color:#fff}}
+.pk{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.tot{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.tot .v{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:28px}.tot .l{font-size:13px;color:var(--mid)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;padding:10px 0 10px 40px;position:relative;border-top:1px solid var(--line)}.steps li:first-child{border-top:0}
+.steps li:before{content:counter(s);position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;background:var(--cyan-soft);color:var(--cyan-ink);font:700 13px 'Josefin Sans',sans-serif;display:flex;align-items:center;justify-content:center}
+@media (max-width:700px){.tot{grid-template-columns:1fr 1fr}}
+.mods{grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
+.phase h3{font-size:19px;margin:2px 0 8px}.phase p{margin-bottom:6px}
+.fx{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;--bar:#E8E8ED}
+:root[data-theme=dark] .fx{--bar:rgba(255,255,255,.14)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .fx{--bar:rgba(255,255,255,.14)}}
+.fx-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.fx-top .k{color:var(--cyan-ink);margin-bottom:6px}.fx-top h3{font-size:clamp(20px,2.6vw,26px);max-width:520px}
+.fx-sel{display:flex;gap:8px;flex-wrap:wrap}.fx-sel .opt{min-height:44px;padding:10px 18px}
+.fx-sum{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:22px}
+.fx-sum div{display:flex;flex-direction:column;gap:2px}
+.fx-sum b{font:700 clamp(20px,2.6vw,28px) 'Josefin Sans',sans-serif;letter-spacing:-.02em;color:var(--title)}
+.fx-sum span{font-size:12.5px;color:var(--mid)}
+.fx-sum .hi b{color:var(--cyan-ink)}
+.fx-key{display:flex;gap:16px;font-size:13px;color:var(--mid);margin-bottom:14px}.fx-key span{display:flex;align-items:center;gap:7px}
+.fx-key .kb{width:12px;height:12px;border-radius:3px;background:var(--bar)}.fx-key .kl{width:18px;height:2px;background:var(--cyan)}
+.fx-phases,.fx-plot,.fx-foot{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.fx-phases{margin-bottom:10px}
+.fx-phases div{border-top:2px solid var(--title);padding-top:8px;font:700 13px 'Josefin Sans',sans-serif;color:var(--title)}
+.fx-phases div.hot{border-color:var(--cyan)}.fx-phases div.pre{border-color:var(--line);color:var(--mid)}
+.fx-phases small{display:block;font:500 11px 'DM Sans',sans-serif;color:var(--mid);margin-bottom:2px}
+.fx-plot{position:relative;height:280px;align-items:end;border-bottom:1px solid var(--line)}
+.fx-col{height:100%;display:flex;align-items:flex-end;justify-content:center}
+.fx-bar{width:66%;background:var(--bar);border-radius:6px 6px 0 0;position:relative;transition:height .5s ease}
+.fx-bar span{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);font:700 12px 'Josefin Sans',sans-serif;color:var(--title);white-space:nowrap}
+.fx-dots{position:absolute;inset:0;pointer-events:none}
+.fx-plot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.fx-plot polyline{fill:none;stroke:var(--cyan);stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.fx-dot{position:absolute;width:10px;height:10px;margin:0 0 -5px -5px;border-radius:50%;background:var(--card);border:2.5px solid var(--cyan)}
+.fx-dot span{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);font:500 11px 'DM Sans',sans-serif;color:var(--cyan-ink);white-space:nowrap}
+.fx-foot{margin-top:10px}
+.fx-f{display:flex;flex-direction:column;gap:2px;font-size:11.5px;color:var(--mid);text-align:center}
+.fx-f b{font:700 13px 'Josefin Sans',sans-serif;color:var(--title)}.fx-f .v{color:var(--title);font-weight:500}
+.fx-read{font-size:15px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);max-width:760px}
+@media (prefers-reduced-motion:reduce){.fx-bar{transition:none}}
+@media (max-width:760px){.fx{padding:18px}.fx-sum{grid-template-columns:repeat(2,minmax(0,1fr))}.fx-sum div:last-child{grid-column:span 2}
+.fx-phases,.fx-plot,.fx-foot{gap:3px}.fx-plot{height:200px}.fx-bar{width:80%}.fx-bar span,.fx-dot span,.fx-f .p,.fx-f .v{display:none}.fx-dot span.e{display:block;font-size:10px}
+.fx-phases{display:none}.fx-f b{font-size:10px}}
+.fx-col.hi{background:var(--cyan-soft);border-radius:8px 8px 0 0}
+.fx-f em{font-style:normal;font-size:10.5px;font-weight:500;min-height:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fx-f em.up{color:var(--cyan-ink)}.fx-f em.dn{color:var(--mid)}
+.fx-key .ks{width:12px;height:12px;border-radius:3px;background:var(--cyan-soft);border:1px solid var(--cyan)}
+@media (max-width:760px){.fx-f em{display:none}}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin-top:12px}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px;border-top:3px solid var(--title)}
+.stage.now{border-top-color:var(--cyan)}.stage.later{border-top-color:var(--line)}
+.stage .k{color:var(--cyan-ink);margin:0}.stage h3{font-size:20px}
+.stage ul{list-style:none;padding:0;margin:0}.stage li{padding:4px 0 4px 22px;position:relative;font-size:14.5px}.stage li:before{content:'✓';position:absolute;left:0;color:var(--cyan-ink)}
+.stage .pr{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--mid)}
+.stage .pr b{font:700 26px 'Josefin Sans',sans-serif;color:var(--title);letter-spacing:-.02em;margin-right:4px}.stage .pr span{display:block;font-size:13px}
+.cmp{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+.cr{display:grid;grid-template-columns:170px minmax(0,1fr) 130px;gap:12px;align-items:center;font-size:14px}
+.ct{display:flex;height:34px;gap:2px}.cs{border-radius:6px;display:flex;align-items:center;padding:0 8px;overflow:hidden}
+.cs span{font-size:12px;font-weight:500;white-space:nowrap}.cs.fee{background:var(--title);color:var(--bg)}.cs.med{background:var(--cyan);color:#0A0A0A}
+.cv{text-align:right;font-variant-numeric:tabular-nums}
+small.sub{font-size:11.5px;color:var(--mid);font-weight:400}
+@media (max-width:640px){.cr{grid-template-columns:1fr;gap:6px}.cv{text-align:left}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin-top:6px}
+.when{display:flex;gap:12px;align-items:flex-start}.when p{font-size:14px;color:var(--mid);margin-top:2px}.when b{font-weight:500;font-size:15px}
+.step{flex:none;width:28px;height:28px;border-radius:50%;background:var(--cyan-soft);color:var(--cyan-ink);font:700 14px 'Josefin Sans',sans-serif;display:flex;align-items:center;justify-content:center}
+.ptab td{font-size:15px}.ptab small.sub{display:block;margin-top:2px}
+.fx-sel .opt.goal{border-color:var(--cyan);color:var(--cyan-ink)}.fx-sel .opt.goal.on{background:var(--cyan);color:#0A0A0A;border-color:var(--cyan)}
+.fx-goal{background:var(--cyan-soft);border-left:3px solid var(--cyan);border-radius:8px;padding:12px 14px;font-size:14.5px;margin:-8px 0 20px}
+.fx-goal b{font-weight:500}
+
+.tb tr.otra td{background:rgba(255,149,0,.07)}
+.tb tr.otra{box-shadow:inset 3px 0 0 #FF9500,0 0 0 1px rgba(255,149,0,.35),0 6px 22px rgba(255,149,0,.28);border-radius:10px}
+.tb tr.otra td:first-child{border-radius:10px 0 0 10px}.tb tr.otra td:last-child{border-radius:0 10px 10px 0}
+@media(max-width:700px){.tb.stk tr.otra{display:block;border-radius:12px;margin:6px 0 12px;padding:6px 8px}.tb.stk tr.otra td{border-radius:0!important;background:transparent}.tb.stk tr.otra{background:rgba(255,149,0,.07)}}
+
+.vig{background:var(--cyan-soft);border:1px solid var(--cyan);border-radius:10px;padding:12px 14px;font-size:14.5px;margin:0 0 14px}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tg h3{font-size:18px;margin:0 0 8px}.tg ol{margin:0;padding-left:22px}.tg li{padding:6px 0;font-size:14.5px;line-height:1.5;border-top:1px solid var(--line)}.tg li:first-child{border-top:0}.tg li::marker{color:var(--cyan-ink);font-weight:600}
+@media(max-width:700px){.terms{grid-template-columns:1fr}}
+
+.mps{display:flex;flex-direction:column;gap:14px}
+.mstage{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--alt)}
+.mstage.on{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan) inset;background:linear-gradient(180deg,var(--cyan-soft),transparent 140px),var(--card)}
+.ms-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.ms-head b{font-family:'Josefin Sans',sans-serif;font-size:19px;color:var(--title);letter-spacing:-.02em}
+.ms-when{font-size:12px;font-weight:500;border-radius:100px;padding:3px 10px;border:1px solid var(--line);color:var(--mid)}
+.mstage.on .ms-when{background:var(--cyan);border-color:var(--cyan);color:#0A0A0A}
+.ms-tot{margin-left:auto;font-size:14px;color:var(--mid)}.mstage.on .ms-tot{color:var(--cyan-ink);font-weight:600}
+.mgrid{display:grid;gap:12px}.g3m{grid-template-columns:repeat(3,1fr)}.g2m{grid-template-columns:repeat(2,1fr)}.g1m{grid-template-columns:1fr}
+.mp{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg);display:flex;flex-direction:column}
+.mp h3{font-size:18px;margin:0 0 10px}
+.mp-fee{font:700 30px 'Josefin Sans',sans-serif;color:var(--title);letter-spacing:-.02em;line-height:1}
+.mp-fee span{font:400 14px 'DM Sans',sans-serif;color:var(--mid);letter-spacing:0}
+.mp-arr{font-size:14px;color:var(--ink);margin:8px 0 12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.mp-sub{display:block;font-size:12.5px;color:var(--mid);margin-top:2px}
+.mp ul{list-style:none;margin:0;padding:0}.mp li{position:relative;padding:3px 0 3px 22px;font-size:14px;color:var(--mid);line-height:1.45}
+.mp li:before{content:"✓";position:absolute;left:0;color:var(--cyan-ink);font-weight:700}
+.g1m .mp{flex-direction:row;flex-wrap:wrap;gap:6px 24px;align-items:flex-start}.g1m .mp h3{flex-basis:100%}.g1m .mp-arr{border:0;margin:0;padding:0;flex:0 0 240px;font-weight:500}.g1m .mp ul{flex:1}
+@media(max-width:820px){.g3m,.g2m{grid-template-columns:1fr}.ms-tot{margin-left:0;flex-basis:100%}.g1m .mp-arr{flex-basis:100%}}
+
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+.hbtn,.hbtn2{display:inline-flex;align-items:center;gap:6px;font:500 15px 'DM Sans',sans-serif;border-radius:100px;padding:11px 20px;text-decoration:none;transition:transform .15s,opacity .15s}
+.hbtn{background:var(--ink);color:var(--bg)}
+.hbtn2{border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.hbtn:hover,.hbtn2:hover{transform:translateY(-1px);opacity:.9}
+@media print{.hero-actions{display:none}}
+
+@media print{:root,:root[data-theme]{--bg:#FFFFFF;--alt:#F5F5F7;--line:#E8E8ED;--mid:#86868B;--ink:#1D1D1F;--title:#0A0A0A;--cyan-ink:#008E90;--cyan-soft:rgba(0,200,202,.08);--card:#FFFFFF;color-scheme:light}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+nav,.themebtn,.hero-actions{display:none!important}
+.card,.mp,.mstage,.tg,.phase,.stage,tr,.fx,.steps li{break-inside:avoid}
+h2,h3,.ms-head,.k{break-after:avoid;break-inside:avoid}h2 .n{break-after:avoid}h2{display:flex;page-break-inside:avoid}#terminos{break-before:page}
+.reveal,[class*=reveal]{opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="https://kreativostudio.com" target="_blank" rel="noopener"><span class="ks">KS</span><span class="wm">Kreativo Studio</span></a><button class="themebtn" id="tb">Claro / Oscuro</button></div></nav>
+<header><div class="wrap"><div class="eyebrow">Propuesta para Abaric · Diciembre 2026</div><h1>Que la tienda nueva venda, y que cada peso se pueda medir</h1><p>Un plan por etapas: primero dar a conocer la tienda y medir todo, después convertir más con datos, y en el segundo año construir comunidad. Todo pensado para llegar a Hot Sale 2027 con datos.</p><div class="hero-actions"><a class="hbtn" href="https://www.kreativostudio.com/credenciales/" target="_blank" rel="noopener">Conoce Kreativo Studio →</a><a class="hbtn2" href="abaric-j9exy.pdf" download="Propuesta Abaric - Kreativo Studio.pdf">Descargar PDF ↓</a></div></div></header>
+<div class="wrap">
+
+<section><h2><span class="n">1</span>Lo que entendimos</h2><div class="grid g4">
+<div class="card due"><div class="when">$300 a $500 mil</div><div class="what">Meta de venta por trimestre en la tienda en línea</div></div>
+<div class="card due"><div class="when">$1,200</div><div class="what">Ticket promedio y mínimo para envío gratis</div></div>
+<div class="card due"><div class="when">$10,000</div><div class="what">Inversión mensual en medios, como apoyo</div></div>
+<div class="card due cy"><div class="when">1 dic</div><div class="what">Lanzamiento de la tienda, sin historial todavía</div></div>
+</div>
+<p class="note">Las tiendas físicas del grupo ya venden alrededor de $500,000 al mes; la meta es que la tienda en línea sume de $300,000 a $500,000 por trimestre, con apoyo de todos los canales: orgánico, WhatsApp, cartera de clientes y tiendas físicas. Los medios pagados aceleran a los maestros de obra, plomeros y electricistas que ya buscan lo que Abaric vende, y la medición permite ver qué canal vende qué.</p>
+</section>
+
+<section><h2><span class="n">2</span>La estrategia: primero que conozcan Abaric, después vender</h2>
+<div class="card"><p class="big">Una tienda nueva no vende desde el primer día: antes tiene que ganarse un lugar y la confianza de quien compra. El primer mes dejamos todo listo y desde el segundo la pauta va en tres fases, cada una medida con lo que de verdad puede lograr.</p></div>
+<div class="grid g3" style="margin-top:12px">
+<div class="card phase"><div class="k">Fase 1 · Meses 2 y 3</div><h3>Dar a conocer Abaric</h3>
+<p>Que maestros de obra, plomeros y electricistas de Querétaro, Hidalgo, Puebla, León, Guadalajara, Monterrey y CDMX conozcan la tienda y confíen en ella.</p>
+<div class="fix"><span class="ar">→</span><div><b>Cómo:</b> video y alcance en Facebook e Instagram, y búsqueda de marca y Shopping en Google. Mensajes de confianza: tiendas físicas que surten, garantía, envío gratis y cupón de 10 %.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Se mide:</b> personas alcanzadas, visitas a la tienda, suscriptores al cupón y audiencias para la fase 2.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Ventas:</b> llegan pocas. No son el objetivo de esta fase.</div></div></div>
+<div class="card phase"><div class="k">Fase 2 · Mes 4</div><h3>Convertir a quien ya nos conoce</h3>
+<p>Volver a quienes visitaron la tienda o dejaron su correo, con el producto que vieron y el cupón de bienvenida.</p>
+<div class="fix"><span class="ar">→</span><div><b>Cómo:</b> remarketing en Meta y Shopping en Google con ferretería y herramientas, línea blanca e iluminación.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Se mide:</b> primeras compras, costo por venta y tasa de conversión de la tienda.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Ventas:</b> empiezan a crecer; con estos datos fijamos la meta de la fase 3.</div></div></div>
+<div class="card phase"><div class="k">Fase 3 · Hot Sale</div><h3>Vender en temporada</h3>
+<p>Día de las Madres y Hot Sale 2027, con la tienda ya conocida, medida y con audiencias propias.</p>
+<div class="fix"><span class="ar">→</span><div><b>Cómo:</b> Shopping y Performance Max en Google, más remarketing en Meta, con las categorías que mejor vendieron.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Se mide:</b> venta y retorno por cada peso invertido.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Ventas:</b> crecen conforme la tienda convierte más; con los datos de las fases 1 y 2 fijamos la meta de temporada.</div></div></div>
+</div>
+<div class="fx" id="fx">
+<div class="fx-top"><div><div class="k">Qué esperamos en el primer año</div><h3>Primero llegan las visitas. Las ventas llegan después.</h3></div>
+<div class="fx-sel" role="group" aria-label="Inversión mensual en medios"><button class="opt" data-inv="10000">$10,000 al mes</button><button class="opt on" data-inv="25000">$25,000 al mes</button><button class="opt goal" data-inv="meta">Para llegar a la meta</button></div></div>
+<div class="fx-sum" id="fxsum"></div>
+<p class="fx-goal" id="fxgoal" hidden></p>
+<div class="fx-key"><span><i class="kb"></i>Visitas desde anuncios</span><span><i class="kl"></i>Conversión del tráfico de anuncios</span><span><i class="ks"></i>Temporada alta</span></div>
+<div class="fx-phases"><div class="pre"><small>Mes 1</small>Arranque</div><div style="grid-column:span 2"><small>Fase 1</small>Dar a conocer</div><div><small>Fase 2</small>Convertir</div><div class="hot"><small>Fase 3</small>Hot Sale</div><div style="grid-column:span 7"><small>Fase 4</small>Crecer, con Buen Fin y Navidad</div></div>
+<div class="fx-plot" id="fxplot"></div>
+<div class="fx-foot" id="fxfoot"></div>
+<p class="fx-read">La publicidad no cuesta lo mismo todo el año. En Hot Sale, Buen Fin y Navidad cada visita sale más cara, pero también se compra más; en febrero y en vacaciones los anuncios bajan de precio y la gente compra menos. Por eso esas temporadas traen menos visitas con la misma inversión, pero más pedidos. Invertir más compra más visitas, audiencias y datos para mejorar la tienda; en todos los casos la pauta tarda en pagarse sola, porque su trabajo en el primer año es que Abaric se conozca y venda cada vez mejor.</p>
+<p class="note">Estimación, si arrancamos en enero de 2027: enero es el mes de arranque y las campañas empiezan en febrero. Ticket de $1,200. Visitas: 2 a 3.5 dólares por mil impresiones en Facebook e Instagram y 0.66 dólares por clic en Google en México (2026), a 19.93 pesos por dólar, ajustados por temporada: 10 % más baratos en febrero y en vacaciones, 20 % más caros en Hot Sale y Navidad y 35 % en Buen Fin. Conversión: la tienda en promedio va de 0.15 % en el primer mes de campañas a 0.85 % en diciembre, la mediana de las tiendas de herramientas y ferretería, con alzas de 40 % en Hot Sale, 50 % en Buen Fin y 30 % en Navidad, y un ticket de 10 % a 20 % más alto en esas fechas. No todo el tráfico convierte igual: quien busca en Google convierte 1.4 veces el promedio, quien ve un anuncio en Facebook o Instagram por primera vez convierte la mitad, y el remarketing a quien ya visitó la tienda convierte el doble. Por eso el ROAS es bajo en los primeros meses, cuando casi todo es tráfico nuevo, y sube cuando ya hay audiencia para remarketing. La meta de $300,000 por trimestre equivale a unos $1,200,000 en el año. En el escenario de la meta, la mezcla es 30 % Meta, 10 % programática de remarketing (2 dólares por mil impresiones), 10 % YouTube (2.20 dólares por mil) y hasta 10 % afiliados con comisión de 10 % sobre la venta; programática arranca en marzo y afiliados crece poco a poco de marzo a junio, mientras se arma la red. El resto va a Google. No contamos el efecto de YouTube en los demás canales. Las cifras reales las vemos cada semana en el tablero de medición.</p>
+</div>
+</section>
+
+<section><h2><span class="n">3</span>Qué alcanza con cada inversión en la fase 1</h2>
+<div class="card"><table class="tb stk">
+<tr><th>Inversión en medios al mes</th><th class="r">Impresiones en Facebook e Instagram</th><th class="r">Personas alcanzadas</th><th class="r">Visitas desde Google</th></tr>
+<tr><td data-l="Inversión"><b>$10,000</b> (lo previsto)</td><td class="r" data-l="Impresiones">100,000 a 176,000</td><td class="r" data-l="Personas">33,000 a 59,000</td><td class="r" data-l="Visitas">230</td></tr>
+<tr class="hl"><td data-l="Inversión"><b>$25,000</b> <span class="pill">Recomendado</span></td><td class="r" data-l="Impresiones">251,000 a 439,000</td><td class="r" data-l="Personas">84,000 a 146,000</td><td class="r" data-l="Visitas">570</td></tr>
+<tr><td data-l="Inversión"><b>$40,000</b></td><td class="r" data-l="Impresiones">401,000 a 702,000</td><td class="r" data-l="Personas">134,000 a 234,000</td><td class="r" data-l="Visitas">910</td></tr>
+</table>
+<p class="note">Con $10,000 al mes, Abaric llegaría a unas 33,000 a 59,000 personas repartidas en siete ciudades: poco para que una tienda nueva se haga conocer. Recomendamos al menos $25,000 al mes desde el mes 2, y decidir la inversión de las fases 2 y 3 con los datos reales. Estimación con 70 % en Facebook e Instagram y 30 % en Google, costo de 2 a 3.5 dólares por mil impresiones y 0.66 dólares por clic en México (2026), 19.93 pesos por dólar y cada persona viendo el anuncio unas tres veces.</p></div>
+</section>
+
+<section><h2><span class="n">4</span>Nuestra recomendación: invertir por fases</h2>
+<div class="card"><p class="big">Recomendamos invertir por fases para que la mayor parte del presupuesto vaya a medios, que es lo que trae visitas a una tienda nueva. En los primeros 6 meses sugerimos solo tres servicios: medios pagados, medición básica para tomar decisiones con datos, y SEO, GEO y AEO básico para empezar a aparecer en Google y en las respuestas de la inteligencia artificial.</p></div>
+
+<div class="card" style="margin-top:12px"><div class="k">Cómo se cobra en los primeros 6 meses</div>
+<div class="two">
+<div class="when"><span class="step">1</span><div><b>Mes 1 · Arranque</b><p>Dejamos todo listo antes de lanzar cualquier campaña: cuentas, catálogo, medición y auditoría del sitio. Este mes solo se paga el arranque.</p></div></div>
+<div class="when"><span class="step">2</span><div><b>Desde el mes 2 · Fee fijo</b><p>Arrancan las campañas y se paga un fee fijo cada mes.</p></div></div>
+</div>
+<table class="tb stk ptab" style="margin-top:16px">
+<tr><th>Servicio</th><th class="r">Arranque, solo el mes 1</th><th class="r">Fee fijo, desde el mes 2</th></tr>
+<tr><td data-l="Servicio"><b>Medios pagados</b><small class="sub">Cuentas, píxel, Merchant Center, catálogo y campañas en Google y Meta</small></td><td class="r" data-l="Arranque">$13,500</td><td class="r" data-l="Fee fijo">$9,500</td></tr>
+<tr><td data-l="Servicio"><b>Medición básica</b><small class="sub">Tag Manager, eventos de compra, conversiones y tablero con reporte mensual</small></td><td class="r" data-l="Arranque">$18,000</td><td class="r" data-l="Fee fijo">$3,000</td></tr>
+<tr><td data-l="Servicio"><b>SEO, GEO y AEO básico</b><small class="sub">Auditoría, palabras clave, fichas, preguntas frecuentes y presencia en IA</small></td><td class="r" data-l="Arranque">$15,500</td><td class="r" data-l="Fee fijo">$7,000</td></tr>
+<tr class="hl"><td data-l="Servicio"><b>Total</b></td><td class="r" data-l="Arranque"><b>$47,000</b></td><td class="r" data-l="Fee fijo"><b>$19,500 al mes</b></td></tr>
+</table>
+<p class="note">Precios en pesos mexicanos, más IVA. La inversión en medios no está incluida: Abaric la paga directo a Google y Meta. Recomendamos $25,000 al mes desde el mes 2.</p></div>
+
+<div class="card" style="margin-top:12px"><div class="k">Cómo se compara</div>
+<table class="tb stk">
+<tr><th>Opción</th><th>Qué incluye</th><th class="r">Arranque</th><th class="r">Fee mensual</th></tr>
+<tr class="otra"><td data-l="Opción">Una agencia que solo gestiona pauta</td><td data-l="Incluye">Medios pagados</td><td class="r" data-l="Arranque">$34,500</td><td class="r" data-l="Fee">$17,000</td></tr>
+<tr><td data-l="Opción"><b>Kreativo Studio, solo pauta</b></td><td data-l="Incluye">Medios pagados</td><td class="r" data-l="Arranque"><b>$13,500</b></td><td class="r" data-l="Fee"><b>$9,500</b></td></tr>
+<tr class="hl"><td data-l="Opción"><b>Kreativo Studio, fase 1 recomendada</b></td><td data-l="Incluye">Medios pagados, medición básica y SEO, GEO y AEO básico</td><td class="r" data-l="Arranque"><b>$47,000</b></td><td class="r" data-l="Fee"><b>$19,500</b></td></tr>
+</table>
+<p class="note">Por $2,500 más al mes que una gestión de pauta sola, Abaric tiene tres servicios: los anuncios, la medición para decidir con datos y el posicionamiento en Google y en la inteligencia artificial.</p></div>
+
+<div class="card" style="margin-top:12px"><div class="k">Después del mes 6</div>
+<div class="fix"><span class="ar">→</span><div><b>Medición y BI completo, y CRO.</b> Con seis meses de datos sabremos dónde se pierde venta en la tienda; ahí conviene un tablero con todas las fuentes y un programa de mejoras de conversión.</div></div>
+<div class="fix"><span class="ar">→</span><div><b>Contenidos en redes, en el segundo año.</b> Cuando la tienda ya venda y tenga audiencia. Antes de cotizarlo hacemos un assessment a detalle de sus redes, con acceso a sus perfiles.</div></div>
+<p class="note">Los precios de medición completa y CRO están en la tabla de abajo; contenidos se cotiza después del assessment. Lo decidimos juntos con los resultados de la fase 1.</p></div>
+</section>
+
+<section><h2><span class="n">5</span>Todos los precios, por módulo</h2>
+<div class="mps">
+<div class="mstage on"><div class="ms-head"><span class="ms-when">Desde el mes 1</span><b>Fase 1 recomendada</b><span class="ms-tot">$47,000 de arranque · $19,500 al mes</span></div><div class="mgrid g3m"><div class="mp"><h3>Medios pagados</h3><div class="mp-fee">$9,500<span> al mes</span></div><div class="mp-arr">Arranque $13,500</div><ul><li>Cuentas, píxel, API de conversiones, Merchant Center y catálogo</li><li>Campañas en Google y Meta</li><li>Optimización, copys, artes y reporte</li></ul></div><div class="mp"><h3>Medición básica</h3><div class="mp-fee">$3,000<span> al mes</span></div><div class="mp-arr">Arranque $18,000</div><ul><li>Plan de medición y Tag Manager</li><li>Eventos de compra y conversiones sin duplicados</li><li>Tablero con reporte mensual</li></ul></div><div class="mp"><h3>SEO, GEO y AEO básico</h3><div class="mp-fee">$7,000<span> al mes</span></div><div class="mp-arr">Arranque $15,500</div><ul><li>Auditoría técnica y palabras clave</li><li>Arquitectura de categorías y consultas en IA</li><li>Fichas, preguntas frecuentes y datos estructurados</li></ul></div></div></div>
+<div class="mstage"><div class="ms-head"><span class="ms-when">Desde el mes 7</span><b>Cuando ya hay datos</b><span class="ms-tot">Se amplía sobre lo de la fase 1</span></div><div class="mgrid g2m"><div class="mp"><h3>Medición y BI completo</h3><div class="mp-fee">$7,500<span> al mes</span></div><div class="mp-arr">Arranque $5,000 al ampliar<span class="mp-sub">$23,000 si se contrata desde cero</span></div><ul><li>Tablero con GA4, Search Console, Google Ads, Meta y BigCommerce</li><li>Reporte semanal</li></ul></div><div class="mp"><h3>CRO, SEO, GEO y AEO completo</h3><div class="mp-fee">$18,000<span> al mes</span></div><div class="mp-arr">Arranque $10,000 al ampliar<span class="mp-sub">$24,500 si se contrata desde cero</span></div><ul><li>Auditoría de experiencia y conversión</li><li>Mejoras cada mes y 2 contenidos</li><li>Monitoreo de búsqueda e IA</li></ul></div></div></div>
+<div class="mstage"><div class="ms-head"><span class="ms-when">Año 2</span><b>Cuando la tienda ya tenga audiencia</b></div><div class="mgrid g1m"><div class="mp"><h3>Contenidos en redes</h3><div class="mp-arr">Se cotiza después de un assessment de sus redes</div><ul><li>Estrategia, pilares, calendario y piezas para sus redes</li><li>Alcance y precio después de revisar a detalle sus perfiles, audiencias y contenidos</li></ul></div></div></div>
+</div>
+<p class="note" style="margin-top:12px">Precios en pesos mexicanos, más IVA. No incluyen la inversión en medios. Cada módulo se puede contratar por separado. La gestión de medios está calculada para inversiones de hasta $25,000 al mes.</p>
+</section>
+
+<section><h2><span class="n">6</span>Los primeros 90 días</h2><div class="card"><ol class="steps">
+<li><b>Mes 1, arranque:</b> creamos y configuramos las cuentas, conectamos el catálogo, dejamos lista la medición y entregamos la auditoría de SEO. Todavía no corren campañas.</li>
+<li><b>Mes 2:</b> lanzamos la fase 1 para dar a conocer Abaric y empezamos las mejoras de SEO en fichas y categorías.</li>
+<li><b>Mes 3:</b> ajustamos mensajes, zonas y presupuesto con lo que muestre el tablero, y preparamos el remarketing de la fase 2.</li>
+</ol></div></section>
+
+<section id="terminos"><h2><span class="n">7</span>Condiciones de la propuesta</h2><p class="vig">Esta propuesta tiene una vigencia de 30 días naturales a partir de su envío, el 12 de diciembre de 2026, y es válida hasta el 11 de enero de 2027.</p><div class="terms"><div class="card tg"><h3>Precios y facturación</h3><ol start="1"><li>Precios en pesos mexicanos (MXN), más IVA.</li><li>El arranque de los módulos contratados se paga al aceptar la propuesta, antes de iniciar el mes 1.</li><li>El fee mensual se factura al inicio de cada mes a partir del mes 2 y se paga dentro de los 10 días naturales siguientes.</li><li>Cada módulo se puede contratar por separado. Si después se amplía a medición y BI completo o a CRO completo, se cobra el arranque "al ampliar" de la tabla de precios.</li></ol></div><div class="card tg"><h3>Inversión en medios</h3><ol start="5"><li>Los medios los paga Abaric directo a Google y Meta con su propio método de pago, y son adicionales a nuestros honorarios.</li><li>El monto de cada mes lo aprueba Abaric por escrito. Kreativo Studio no lo excede sin autorización.</li><li>La gestión de medios está calculada para inversiones de hasta $25,000 al mes. Si la inversión crece por encima de ese monto, o se suman canales como programática, afiliados o YouTube, el fee se ajusta de común acuerdo antes de aplicarlo.</li><li>Las cuentas publicitarias, la medición y el catálogo quedan a nombre de Abaric. Sus datos son suyos.</li></ol></div><div class="card tg"><h3>Arranque y aprobaciones</h3><ol start="9"><li>El mes 1 empieza cuando tenemos los accesos a Google Ads, Meta, GA4, Search Console y BigCommerce. Los tiempos corren a partir de ese momento.</li><li><b>Ventana de arranque.</b> Si el inicio se recorre más de 60 días naturales después de aceptar la propuesta por causas ajenas a Kreativo Studio, cualquiera de las partes puede revisar estos términos.</li><li>Abaric aprueba por escrito mensajes y creatividades antes de publicarlos. Precios, promociones, inventario y envíos son responsabilidad de Abaric.</li><li>Los cambios técnicos en BigCommerce los implementa el equipo de Sistemas de Abaric. Kreativo Studio entrega las recomendaciones y los textos de fichas y categorías, y revisa que queden bien.</li><li>Las proyecciones de visitas, pedidos y ventas de esta propuesta son estimaciones con referencias de mercado, no una garantía de resultados. Las cifras reales las vemos cada semana en el tablero.</li></ol></div><div class="card tg"><h3>Relación</h3><ol start="14"><li>Contratación mínima de 6 meses a partir del inicio de las campañas, en el mes 2. Después, cualquiera de las partes puede terminar el servicio con 30 días de aviso por escrito.</li><li>Las creatividades y textos desarrollados para el proyecto son de Abaric una vez pagados. La metodología y las herramientas de Kreativo Studio siguen siendo de Kreativo Studio.</li><li>Si hace falta una herramienta de terceros, como un conector de datos para el tablero, se propone y se aprueba antes, y se factura aparte.</li><li>Ambas partes mantienen la confidencialidad de la información compartida. Solo manejamos métricas agregadas, sin datos personales de sus clientes.</li></ol></div></div></section>
+
+<section><h2><span class="n">8</span>Siguientes pasos</h2><div class="card"><ol class="steps">
+<li>Sistemas crea las cuentas de Google Ads y Meta Ads y nos da acceso, junto con GA4, Search Console y BigCommerce.</li>
+<li>Revisamos juntos categorías prioritarias, márgenes y zonas.</li>
+<li>Elegimos módulos y arrancamos.</li>
+</ol></div></section>
+</div>
+<footer><div class="wrap">Kreativo Studio · Propuesta confidencial para Abaric · Diciembre 2026 · <a href="https://kreativostudio.com" target="_blank" rel="noopener">kreativostudio.com</a></div></footer>
+<script>{try{const t=localStorage.getItem('ks-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}
+document.getElementById('tb').addEventListener('click',()=>{const r=document.documentElement,c=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=c==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('ks-theme',n)}catch(e){}})}</script>
+
+<script>{
+const FX=19.93,CPM=2.75*FX,CPC=0.66*FX,TK=1200;
+const MES=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const ON=[0,1,1,1,1,1,1,1,1,1,1,1];
+const MIX=[[.7,0],[.7,0],[.7,.15],[.5,.35],[.4,.3],[.4,.3],[.4,.3],[.4,.3],[.4,.3],[.4,.3],[.4,.3],[.4,.3]];
+const CH={g:1.4,p:.5,r:2},CTRP=.01,CTRR=.015;
+const BASE=[0,.0015,.0025,.004,.0055,.0065,.007,.0072,.0075,.0078,.0082,.0085];
+const COST=[1,.9,1,1,1.2,1,.9,.95,1,1.1,1.35,1.2];
+const CVM=[.9,1,1,1,1.4,1,.95,1,1,1,1.5,1.3];
+const TKM=[1,1,1,1,1.1,1,1,1,1,1,1.2,1.15];
+const SEA=['Arranque','','','','Hot Sale','','Vacaciones','','','','Buen Fin','Navidad'];
+const HI=[0,0,0,0,1,0,-1,0,0,0,1,1];
+const CV=BASE.map((b,i)=>b*CVM[i]);
+function vis(inv,i,amp){if(!ON[i])return{g:0,p:0,r:0,d:0,y:0,a:0};const[m,rt]=MIX[i],c=COST[i];
+ if(!amp)return{g:inv*(1-m)/(CPC*c),p:inv*m*(1-rt)/(CPM*c)*1000*CTRP,r:inv*m*rt/(CPM*c)*1000*CTRR,d:0,y:0,a:0};
+ const early=i<2,M=.3,D=early?0:.1,Y=.1,A=AFF[i],G=1-M-D-Y-A,Mr=early?0:rt;
+ return{g:inv*G/(CPC*c),p:inv*M*(1-Mr)/(CPM*c)*1000*CTRP,r:inv*M*Mr/(CPM*c)*1000*CTRR,d:inv*D/(CPMD*c)*1000*CTRD,y:inv*Y/(CPMY*c)*1000*CTRY,a:inv*A}}
+const AFF=[0,0,.03,.05,.08,.1,.1,.1,.1,.1,.1,.1],CPMD=2*FX,CTRD=.008,CPMY=2.2*FX,CTRY=.005,COM=.1;
+const CVB=CV.map((c,i)=>{const v=vis(10000,i),t=v.g+v.p+v.r;return t?c*(v.g*CH.g+v.p*CH.p+v.r*CH.r)/t:0});
+const CVA=CV.map((c,i)=>{const v=vis(10000,i,1),t=v.g+v.p+v.r+v.d+v.y;return t?c*(v.g*CH.g+v.p*CH.p+(v.r+v.d)*CH.r+v.y*CH.p)/t:0});
+const VMAX=4700,CMAX=.02;
+const f=n=>'$'+Math.round(n).toLocaleString('en-US'),nf=n=>Math.round(n).toLocaleString('en-US'),pc=c=>(c*100).toLocaleString('es-MX',{maximumFractionDigits:2})+' %';
+const plot=document.getElementById('fxplot'),foot=document.getElementById('fxfoot'),sum=document.getElementById('fxsum');
+plot.innerHTML=MES.map((m,i)=>'<div class="fx-col'+(HI[i]>0?' hi':HI[i]<0?' lo':'')+'"><div class="fx-bar" style="height:0"><span></span></div></div>').join('')+'<svg viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true"><polyline/></svg><div class="fx-dots"></div>';
+function drawLine(C){plot.querySelector('.fx-dots').innerHTML=C.map((c,i)=>{if(!ON[i])return '';const x=(i+.5)/12*100,y=c/CMAX*100;return '<div class="fx-dot" style="left:'+x.toFixed(2)+'%;bottom:'+y.toFixed(2)+'%"><span class="'+(i==1||i==11?'e':'')+'">'+pc(c)+'</span></div>'}).join('');
+plot.querySelector('polyline').setAttribute('points',C.map((c,i)=>!ON[i]?null:(((i+.5)/12)*1200).toFixed(1)+','+(100-c/CMAX*100).toFixed(1)).filter(Boolean).join(' '))}
+drawLine(CVB);
+function run(inv,amp){
+ const R=sim(inv,amp),VM=Math.max(...R.map(r=>r.v))*1.15;
+ const bars=plot.querySelectorAll('.fx-bar');R.forEach((r,i)=>{bars[i].style.height=(r.v/VM*100).toFixed(1)+'%';bars[i].firstChild.textContent=''});
+ foot.innerHTML=R.map((r,i)=>'<div class="fx-f"><b>'+MES[i]+'</b><em class="'+(HI[i]>0?'up':'dn')+'">'+(SEA[i]||'&nbsp;')+'</em>'+(ON[i]?'<span class="p">'+nf(r.v)+' visitas</span><span class="p">'+r.p+' pedidos</span><span class="v">'+f(r.s)+'</span>':'<span class="p">Sin campañas</span>')+'</div>').join('');
+ const T=R.reduce((a,r)=>({v:a.v+r.v,p:a.p+r.p,s:a.s+r.s}),{v:0,p:0,s:0}),H2=R.slice(6).reduce((a,r)=>({s:a.s+r.s}),{s:0}),I=inv*ON.reduce((a,b)=>a+b,0);
+ sum.innerHTML=[['Medios en el año',f(I)],['Visitas desde anuncios',nf(T.v)],['Pedidos',nf(T.p)],['Venta del año',f(T.s),'hi'],['ROAS del año · '+(H2.s/(inv*6)).toFixed(1)+' de julio a diciembre',(T.s/I).toFixed(1)]].map(([l,v,c])=>'<div class="'+(c||'')+'"><b>'+v+'</b><span>'+l+'</span></div>').join('');
+}
+const GOAL=1200000;
+function sim(inv,amp){return MIX.map((x,i)=>{const w=vis(inv,i,amp),aff=w.a/COM,pa=Math.round(aff/(TK*TKM[i]));const v=Math.round((w.g+w.p+w.r+w.d+w.y)/10)*10,p=Math.round((w.g*CH.g+w.p*CH.p+(w.r+w.d)*CH.r+w.y*CH.p)*CV[i])+pa;return{v,p,s:Math.round(p*TK*TKM[i])}})}
+let META=25000;while(sim(META,1).reduce((a,r)=>a+r.s,0)<GOAL&&META<1e6)META+=5000;
+const goal=document.getElementById('fxgoal');
+document.querySelectorAll('.fx-sel .opt').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.fx-sel .opt').forEach(x=>x.classList.toggle('on',x===b));const g=b.dataset.inv==='meta';goal.hidden=!g;if(g)goal.innerHTML='<b>'+f(META)+' al mes en medios</b> es lo que haría falta, según nuestros cálculos, para que la tienda en línea venda $300,000 por trimestre. Con este presupuesto ya conviene sumar medios que con $10,000 o $25,000 no alcanzan: <b>programática</b> para remarketing en sitios y apps, <b>afiliados</b> que cobran solo cuando hay venta, y <b>YouTube</b> para dar a conocer la marca. Por eso cambia la mezcla y cada peso rinde más.';run(g?META:+b.dataset.inv,g);drawLine(g?CVA:CVB)}));
+run(25000);
+}</script>
+</body>
+</html>
